@@ -139418,7 +139418,7 @@
     "summary": "Queen's Garments is a pack that has undergarments fit for royalty. They feature many customisation options such as body sculpts and PHYSICS.",
     "description": "<p>A collection fit for your queen and all her needs<br>Only for bt1; pillar outfit available for bt3; roughly half of the outfits are also compatible with tiefling bt1<br>Uses camp clothing, camp shoes and underwear slot (accessories)</p>\n<p>Some of the included outfits:<br>Crimson Wings, Royal Knight, Bifrost, Eternal Queen, Scarlet<br><img src=\"https://image.modcdn.io/members/5372/35718117/profileeqllist/outfits1.jpg\" alt=\"\" width=\"400\" height=\"225\"></p>\n<p>Crimson Monarch, Secret Therapy, Artor, Valkyrie, Pillar<br><img src=\"https://image.modcdn.io/members/5372/35718117/profileeqllist/outfits2.jpg\" alt=\"\" width=\"400\" height=\"225\"></p>\n<p>Tactical Dress, Duskraven, Loveless, Cyber Bunny, Chic<br><img src=\"https://image.modcdn.io/members/5372/35718117/profileeqllist/outfits3.jpg\" alt=\"\" width=\"400\" height=\"225\"></p>\n<p>Commissioned for Morgana Evelyn<br>Pillar/Valkyrie BT3 refit commissioned for JC<br>Valkyrie outfit commissioned for Anonymous<br>Aesir outfit commissioned for Albion<br>Tiefling bt1 compatibility commissioned for Noir, Tina and Anonymous<br><br>Credits:<br>Duskraven - <a href=\"https://www.patreon.com/arideyya\">Arideyya</a><br>Secret Therapy - outfit by <a href=\"https://www.patreon.com/arideyya\">Arideyya</a><br>Additional glamour screenshots - Lara</p>\n<p>Find Queen's Garments at the following locations:<br>Nautiloid: “Tutorial” Chest<br>Act 1: Ethel - Emerald Grove<br>Act 2: Quartermaster Talli - Last Light Inn<br>Act 3: Lorroakan’s Projection/Rolan - Sorcerous Sundries<br>            Skittle - Heapside Prison</p>\n<p>Bugs and feedbacks are appreciated<br>If you like my works, please consider supporting me and/or becoming a member at the link below!</p>\n<p><a href=\"https://buymeacoffee.com/skirbie\"><img src=\"https://image.modcdn.io/members/5372/35718117/profile/bmc-button-memberships.png\" alt=\"\" width=\"300\" height=\"84\"></a></p>",
     "date_added": 1754207608,
-    "date_updated": 1793103987,
+    "date_updated": 1796453239,
     "date_live": 1754210788,
     "visible": 1,
     "status": 1,
@@ -139432,15 +139432,15 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/5372/35718117/crop_100x100/lanaya_eru_is_curious_about_mys.jpg"
     },
     "modfile": {
-      "id": 8184933,
+      "id": 8569792,
       "mod_id": 5138870,
-      "version": "1.0.0.42",
-      "filename": "eqlngerie_7b25c953-f727-cab3-3-0cd7.zip",
-      "changelog": "- added the regal set (bt1/2/3/4 + tief)\n- added bt3 support for secret therapy",
-      "date_added": 1788727691,
+      "version": "1.0.0.43",
+      "filename": "eqlngerie_7b25c953-f727-cab3-3-hobi.zip",
+      "changelog": "- added the Frost Queen set (bt1/3)",
+      "date_added": 1796453185,
       "date_updated": 0,
-      "date_scanned": 1788727764,
-      "filesize": 295194226,
+      "date_scanned": 1796453257,
+      "filesize": 303506683,
       "platforms": [
         {
           "platform": "windows",
@@ -139448,15 +139448,15 @@
         },
         {
           "platform": "mac",
-          "status": 1
+          "status": 0
         },
         {
           "platform": "xboxseriesx",
-          "status": 1
+          "status": 0
         },
         {
           "platform": "ps5",
-          "status": 1
+          "status": 0
         }
       ]
     },
@@ -139531,10 +139531,6 @@
     ],
     "platforms": [
       {
-        "platform": "windows",
-        "modfile_live": 8184933
-      },
-      {
         "platform": "mac",
         "modfile_live": 8184933
       },
@@ -139545,6 +139541,10 @@
       {
         "platform": "ps5",
         "modfile_live": 8184933
+      },
+      {
+        "platform": "windows",
+        "modfile_live": 8569792
       }
     ]
   },
@@ -165570,7 +165570,7 @@
     "summary": "Brings an Ice and Shadow Themed Warlock subclass to Baldur's Gate 3, complete with unique subclass features, brand new spells and visual effects, homebrew eldritch invocations, and full level 20 progression.",
     "description": "<div style=\"text-align:center;\"><em><u><strong><span style=\"font-size:large;\">If you enjoy the mod please consider endorsing it!</span></strong></u></em></div>\n<p><strong>UPDATE 1.0.0.54: </strong>I removed the animation overrides in this mod and updated the relevant spell animations. This is part of an effort to consolidate my animation overrides in <a href=\"https://mod.io/g/baldursgate3/m/aurils-book-of-spells#description\">Auril's Book of Spells</a> for better overall mod compatibility.</p>\n<div><span style=\"font-size:large;\"><em><strong>The Frozen Shadow Warlock Subclass</strong> </em>features full level 20 support following standard 5e progression. It is designed with a lot of player agency and flexibility in mind with a ton of new spells, visual effects, and homebrewed eldritch invocations - including your very own Tressym companion named <em>Meringue</em>.</span></div>\n<div><strong>Huge thank you to  <a href=\"https://www.nexusmods.com/profile/SolTheWitchBish\" rel=\"nofollow\">Sol</a>, <a href=\"https://www.tumblr.com/baelthi-vp?source=share\" rel=\"nofollow\">Baelthi</a>, satanfish, Lemon Cake, and DieRadian for taking so many incredible photos!</strong></div>\n<div>\n<div> </div>\n<hr></div>\n<div><strong><span style=\"font-size:x-large;\">Expanded Spell List</span></strong></div>\n<ol>\n<li><em>Glacial Rend, Ice Knife, Umbral Smite</em></li>\n<li><em>Binding Ray, Nightbringer's Grasp</em></li>\n<li><em>Soul Rend, Sleet Storm</em></li>\n<li><em>Bonefrost, Ice Storm</em></li>\n<li><em><span style=\"font-size:medium;\">Cone of Cold, Banishing Smite, Step of Ice and Shadow</span></em></li>\n</ol>\n<p><strong><span style=\"font-size:x-large;\">Eldritch Invocations</span></strong></p>\n<ol>\n<li><em>Flurry Spirit - </em>Once per short rest, you may summon <em>Meringue the Tressym</em> as your familiar companion.</li>\n<li><em>Tomb of Levistus - </em>Implemented essentially as written in 5e.</li>\n<li><em>Shattered Will - </em>When you strike a target with <em>Umbral Smite</em> you may deal additional necrotic damage and possibly frighten the target.</li>\n<li><em>Grasp of Stygia - Levistus's Freezing Ray</em> can knock targets prone.</li>\n<li><em>Frostmaiden's Kiss - </em>When you hit a creature with <em>Levistus's Freezing Ray</em> you may cast <em>Armor of Agathys, Ice Knife, </em>or <em>Glacial Rend</em> using a bonus action.</li>\n</ol>\n<p><strong><span style=\"font-size:x-large;\">Subclass Features</span></strong><br><strong><br><span style=\"font-size:large;\">Level 1 Subclass Features</span></strong><br><br><span style=\"font-size:large;\"><strong>Rimebound Curse</strong></span><br>Once per short rest, curse a creature. Affected target's movement speed is halved, they cannot take reactions, and they take additional cold damage from your spells and cantrips.<br><strong><span style=\"font-size:large;\"> </span></strong><br><strong><span style=\"font-size:large;\">Eldritch Frost</span></strong><br>You gain the <em>Frostbite Blade</em> and <em>Levistus's Freezing Ray</em> cantrips.<br>Eldritch Invocations affecting <em>Eldritch Blast</em> also apply their benefits to <em>Levistus's Freezing Ray</em><br><br><strong><span style=\"font-size:large;\">Level 6 Subclass Feature </span></strong><br><br><strong><span style=\"font-size:large;\">Chilling Retribution</span></strong><br><span style=\"font-size:medium;\">Once per short rest, use your reaction to retaliate against an attacking creature, dealing cold damage and possibly freezing them in place. You then heal for half the damage dealt to the target.</span><br><br><strong><span style=\"font-size:large;\">Level 10 Subclass Feature</span></strong><br><br><strong><span style=\"font-size:large;\">Aegis of Frozen Shadow</span></strong><br>You gain resistance to cold and necrotic damage.<br>Whenever a creature affected by Rimebound Curse dies, your Armor Class increases by an amount equal to your Charisma Modifier for 2 turns.<br><br><strong><span style=\"font-size:large;\">Level 14 Subclass Feature </span></strong><br><br><strong><span style=\"font-size:large;\">Fracture of the Frozen Veil</span></strong><br><em>Your connection to your patron deepens, granting you the power to fracture the very fabric of reality and enshroud it in the eternal cold of your patron's domain.</em><br><br>You can cast <em>Polar Midnight </em>once per long rest without expending a spell slot.<br><br></p>\n<div><hr></div>\n<p><strong><span style=\"font-size:x-large;\">Credits and Thanks</span></strong><br><br>Thank you to everyone from the <a href=\"https://discord.gg/gumE6CUVnc\" rel=\"nofollow\">Faerun Fashionistas</a> Discord who captured the ABSOLUTELY STUNNING photos you see above and also for play-testing everything for me!!<br><br><strong>Photos By:</strong><a href=\"https://www.tumblr.com/baelthi-vp?source=share\" rel=\"nofollow\"><br>Baelthi</a><br>satanfish<br>Lemon Cake<br><a href=\"https://www.nexusmods.com/profile/SolTheWitchBish\" rel=\"nofollow\">Sol</a><br>DieRadian<br><br>Mods used in Photos:</p>\n<ul>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/87\" rel=\"nofollow\">Basket full of equipment</a></li>\n<li><a href=\"https://mod.io/g/baldursgate3/m/dark-urge-slayer-equipment-and-spells#description\" rel=\"nofollow\">Dark Urge - Slayer Equipment and spells</a></li>\n<li><a href=\"https://www.patreon.com/posts/expeditioners-vt-153376754\" rel=\"nofollow\">Expeditioner Glam</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/22080\" rel=\"nofollow\">Glade of Dantus and Aleena Rivers</a></li>\n<li><a href=\"https://www.patreon.com/posts/152813176?utm_campaign=postshare_fan\" rel=\"nofollow\">Sol's Witch Hat</a></li>\n<li><a href=\"https://www.patreon.com/posts/139931069?utm_campaign=postshare_fan\" rel=\"nofollow\">Raven Witch Outfit</a></li>\n<li><a href=\"https://www.patreon.com/posts/outlaw-male-body-146018851\" rel=\"nofollow\">Outlaw</a></li>\n<li><a href=\"https://www.patreon.com/posts/roseblood-male-2-144865015\" rel=\"nofollow\">Roseblood</a></li>\n<li><a href=\"https://mod.io/g/baldursgate3/m/mb0-moonlighthc\" rel=\"nofollow\">Moonlight Horn Collection</a></li>\n<li><a href=\"https://www.patreon.com/posts/dark-crusader-2-145721078\" rel=\"nofollow\">Dark Crusader</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/7812\" rel=\"nofollow\">Baldurian Beauty</a></li>\n<li><a href=\"https://www.patreon.com/posts/parthenoa-outfit-134354658\" rel=\"nofollow\">Parthanoa</a></li>\n<li><a href=\"https://www.patreon.com/posts/tinkerers-153455199\" rel=\"nofollow\">Tinkerer's Outfit</a></li>\n<li><a href=\"https://www.patreon.com/posts/wild-witchs-150363312\" rel=\"nofollow\">Wild Witch's Delight</a></li>\n<li><a href=\"https://www.patreon.com/posts/midnight-sparkle-152224121\" rel=\"nofollow\">Midnight Sparkle</a></li>\n<li><a href=\"https://www.patreon.com/posts/swan-lake-1k-142586708\" rel=\"nofollow\">Odile</a> with textures by <a href=\"https://www.patreon.com/cw/Bambi09\" rel=\"nofollow\">Bambi</a></li>\n<li><a href=\"https://www.patreon.com/posts/nereid-female-1-153046070\" rel=\"nofollow\">Nereid</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/205\" rel=\"nofollow\">Toarie's Character Creation Presets</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/13365\" rel=\"nofollow\">Rox's Shimmering Eyes</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/315\" rel=\"nofollow\">Eyes of the Beholder</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/2900\" rel=\"nofollow\">Astralities' Fantasy Skintones</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/13881\" rel=\"nofollow\">Hijimare Hairs</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/16198\" rel=\"nofollow\">Myky's Hairstyles</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/5905\" rel=\"nofollow\">Alternate Horns</a></li>\n<li><a href=\"https://www.nexusmods.com/baldursgate3/mods/1226\" rel=\"nofollow\">Horns of Thedas</a></li>\n<li>BW piercings and earring by <a href=\"https://www.patreon.com/cw/badwitch69\" rel=\"nofollow\">Badwitch69</a> (archived mod)</li>\n</ul>\n<p><strong><span style=\"font-size:x-large;\">Subclass Icon</span></strong><br><span style=\"font-size:large;\">Huge thank you to <a href=\"https://www.nexusmods.com/profile/KinntheGreen/mods\" rel=\"nofollow\">Kinn</a> for her incredible work on the subclass icon!!</span></p>",
     "date_added": 1775541012,
-    "date_updated": 1796188214,
+    "date_updated": 1796433177,
     "date_live": 1775622626,
     "visible": 1,
     "status": 1,
@@ -165584,15 +165584,15 @@
       "profile_img_100x100_url": "https://assets.modcdn.io/images/placeholder/avatar_100x100.png"
     },
     "modfile": {
-      "id": 8558003,
+      "id": 8568791,
       "mod_id": 5960090,
-      "version": "1.0.0.54",
-      "filename": "frozenwarlock_441b39cb-b4d0-4c-epws.zip",
-      "changelog": "- Fixed minor VFX issues\n- Removed animation overrides for better mod compatibility",
-      "date_added": 1796186745,
+      "version": "1.0.0.55",
+      "filename": "frozenwarlock_441b39cb-b4d0-4c-5hb2.zip",
+      "changelog": "- Fixed Agonizing Blast for Levistus's Freezing Ray.",
+      "date_added": 1796433121,
       "date_updated": 0,
-      "date_scanned": 1796186783,
-      "filesize": 18318887,
+      "date_scanned": 1796433162,
+      "filesize": 18318890,
       "platforms": [
         {
           "platform": "windows",
@@ -165671,7 +165671,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8558003
+        "modfile_live": 8568791
       }
     ]
   },
