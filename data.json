@@ -62959,7 +62959,7 @@
       "changelog": "4.15.0.1\n\n- fix(animate-dead): kill raised undead on long rest and leave a bone pile\n- Updated italian transaltion (#1901)\n- fix(warlock): apply Agonizing Blast only to cantrips with Pact of the Tome",
       "date_added": 1797423156,
       "date_updated": 0,
-      "date_scanned": 0,
+      "date_scanned": 1797423442,
       "filesize": 146864538,
       "platforms": [
         {
