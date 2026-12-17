@@ -69774,7 +69774,7 @@
     "summary": "A set of endgame equipment to go with the Bladesinger subclass mod but does not require one.",
     "description": "<p>A series of equipment to go with Bladesinger subclass mods though one is not required.<br>This is the Bladesinger mod I use: <a href=\"https://mod.io/g/baldursgate3/m/bladesinger\">https://mod.io/g/baldursgate3/m/bladesinger</a><br><br>Locations:<br>Alla Breve (Hat) - Helsik<br>Upper Mordent (Chest) - Sorcerous Sundries Vendor<br>Caesuras (Gloves) - Mystic Carrion<br>Crotchets (Boots) - Popper</p>\n<p>Baritone (Finesse Longsword) - Damon<br>Tremolo (Rapier) - Damon<br><br>To add items to Tutorial Chest, use this mod: <a href=\"https://mod.io/g/baldursgate3/m/raiment-bladesinger-tut-chest\">Tutorial Chest has Raiment of the Bladesinger for Baldur's Gate 3 - mod.io</a></p>\n<p> </p>\n<p>I don't really know anything about music. I looked up lists of music terms to name these items to play off the \"song\" portion of the School of Bladesinging Wizard Subclass.<br><br>NOTE: Screenshots are from an older, unpublished version of the mod.</p>",
     "date_added": 1729879426,
-    "date_updated": 1747989044,
+    "date_updated": 1797467160,
     "date_live": 1729879622,
     "visible": 1,
     "status": 1,
@@ -69788,15 +69788,15 @@
       "profile_img_100x100_url": "https://assets.modcdn.io/images/placeholder/avatar_100x100.png"
     },
     "modfile": {
-      "id": 5855463,
+      "id": 8622002,
       "mod_id": 4441229,
-      "version": "2.0.0.6",
-      "filename": "raiment_of_the_bladesingers_b6-1hun.zip",
-      "changelog": "-Added weapons to Damon in Act 3.",
-      "date_added": 1733920692,
+      "version": "2.0.0.7",
+      "filename": "raiment_of_the_bladesingers_b6-b1du.zip",
+      "changelog": "-Fixed drop rates\n-Removed weapons from vendors; can only be found in chest now.",
+      "date_added": 1797467121,
       "date_updated": 0,
-      "date_scanned": 1733921002,
-      "filesize": 232728,
+      "date_scanned": 1797467128,
+      "filesize": 233680,
       "platforms": [
         {
           "platform": "windows",
@@ -69804,15 +69804,15 @@
         },
         {
           "platform": "mac",
-          "status": 1
+          "status": 0
         },
         {
           "platform": "xboxseriesx",
-          "status": 1
+          "status": 0
         },
         {
           "platform": "ps5",
-          "status": 1
+          "status": 0
         }
       ]
     },
@@ -69852,10 +69852,6 @@
     ],
     "platforms": [
       {
-        "platform": "windows",
-        "modfile_live": 5855463
-      },
-      {
         "platform": "mac",
         "modfile_live": 5855463
       },
@@ -69866,6 +69862,10 @@
       {
         "platform": "ps5",
         "modfile_live": 5855463
+      },
+      {
+        "platform": "windows",
+        "modfile_live": 8622002
       }
     ]
   },
@@ -123728,9 +123728,9 @@
     "name": "B52's Finesse Weaponry",
     "name_id": "b52s-finesse-bludgeoning-weapon-armory",
     "summary": "Mod pack that adds 50 weapons with the 'Finesse' tag to the tutorial chest, and spread throughout the world.",
-    "description": "<h3>[15/10/2026] Now available on consoles!</h3>\n<h2>-----------------------------------------------------------------------------------------------------------------------</h2>\n<p>Not enough weapons with the 'Finesse' tag? </p>\n<p>This mod adds 50 unique weapons that can be used effectively with your DEX modifier.</p>\n<p>The weapons can be found in the tutorial chest (unless you're using a mod that overrides its contents), but they're also placed in semi-thought out places.</p>\n<p> </p>\n<p>(The previous version of the mod included only bludgeoning weapons. That restricition was ditched due to how limiting it was towards what weapons could be created. The weapons from that version are still present, some have been altered/fixed.)</p>\n<p> </p>\n<p><em><strong>DISCLAIMER: The 'new' models in the mod were created from assets already present in the toolkit.</strong></em></p>\n<p> </p>\n<p>Special thanks to the members of the Toolkit Modding section in the Larian discord, in particular <a href=\"https://baldursgate3.game/mods#/u/xiphiasrex/\" target=\"_blank\" rel=\"noopener noreferrer\">@XiphiasRex</a>, @EvilSnail0fDestruktion, @Sukamonn.</p>\n<p>Also a special thanks to my buddy <a href=\"https://www.instagram.com/escutegontcha/\" target=\"_blank\" rel=\"noopener noreferrer\">Gontcha</a>, who doesn't even play the game, but helped me with a few icons.</p>\n<p> </p>\n<p> </p>\n<p>Check out my other mod: <a href=\"https://mod.io/g/baldursgate3/m/b52stimelostweaponry#description\">B52's Timelost Arsenal</a>!</p>\n<h2><strong>-SPOILERS-</strong></h2>\n<p> </p>\n<p>After the tutorial, the weapons can be found in the following places:</p>\n<p> </p>\n<blockquote>\n<p>Bar Mace: Chest in crashed Nautiloid, one corpse in the crash area, shops.</p>\n<p>Iron Whip: Backpack near Abdirak inside the Goblin Camp.</p>\n<p>Dextrous Cultist Branding Iron: Priestess Gut</p>\n<p>Bar Mace +1: Shops, randomized loot drops.</p>\n<p>Chiontar' Flow: Corpse in the Nautiloid Crash Area</p>\n<p>Thrice-Blade: Ogre in the Blighted Village</p>\n<p>Flaming Fist's Arming Sword: Dead Tiefling in Blighted Village</p>\n<p>War-Trick: Minthara</p>\n<p>Militia's Handaxe: Bandit's Outside Crypt.</p>\n<p>Enforcer Electric Club: Blighted Village Chest.</p>\n<p>Dragon's Horns Trident: Skeleton near river, near hyenas/gnolls in Act 1.</p>\n<p>Axe of the Brutish Warlord: Barbarian Duergar near Underdark Raft (Gekh Coal's underling)</p>\n<p>Spine of the Chilling Fiend: Harpy's Nest</p>\n<p>Chattering Skull of the Necromancer: Auntie Ethel</p>\n<p>Foreign Haladie: Locked crate near crashed nautiloid (usually contains leather helmet)</p>\n<p>Blade of the Sacrifical Mage: Gur Hunter's backpack (near Ethel's house)</p>\n<p>Corellon's Guidance: Zhentarim Chest - Goblin Camp</p>\n<p>Icevein Crusher: Filro the Forgotten - Underdark</p>\n<p>Guilded Torch of the Night: Underdark Selunite Outpost</p>\n<p>Goblin King's Scimitar: Chest after Dror Ragzlin Fight.</p>\n<p>Eastern-Lands Katar: Spectator in the Underdark</p>\n<p>Western-Lands Katar: Chest in Waukeen's Rest (Same chest as Hamarhraft).</p>\n<p>Great Saw Sword: Chest in Masonry (Same chest as Helmet of Arcane Acuity)</p>\n<p>Sharrite Ceremonial Blade: Chest in Shar's Spear room. (Library)</p>\n<p>Lolth Loyalist's Arming Sword: Dhourn (Drow near Spectator in the Underdark)</p>\n<p>Bar Mace + 2: Shops, Randomized drops.</p>\n<p>Oakfather's Sickle: Kagha's chest in Druid Grove.</p>\n<p>Weight of the Faithful: Chest in Goblin Camp Prison.</p>\n<p>Brutish Rapier: Herdmaster Skarjall (the one Duergar hitting the Rothé)</p>\n<p>The Maw of Nine Hells: Chest near Nessa (Yurgir's Displacer Beast)</p>\n<p>Crackling Fangs: Reward from Alfira (rescuing Tieflings from Moonrise)</p>\n<p>Watcher's Hook: Chest in Steel Foundry (metal chest near Elevator. The chest contains metal bars)</p>\n<p>Star Mace: Selûne Chest under Stromshore Tabernacle</p>\n<p>Adamantine Hook Blade: Grym (Adamantine Golem)</p>\n<p>Guilded Hook Blade: Chest in W'Wargaz's room.</p>\n<p>Death Knight's Blade: Chest in Ketheric's room (Moonrise Towers)</p>\n<p>High Druid's Thorn Lash: (Chest in Reithwin Tollhouse)</p>\n<p>Thisobald's Elixir Ladle: Thisobald Thorm - Waning Moon.</p>\n<p>Yurgir's Bluntblade: Yurgir - Sharran Temple</p>\n<p>Silvertongue's Shieldbow: Prison Warden in Moonrise Towers.</p>\n<p>Terrible Sickle: Dribbles' doppelganger</p>\n<p>Staff of the Mad Warlock: Mimic inside Moonrise Towers.</p>\n<p>Resonating Glass Blackjack: Nylruna's Chest</p>\n<p>Eldritch Force Scepter: Stormshore Tabernacle - Underground Chests</p>\n<p>Bhaalist Trifecta: Helena Anchev (Orin's Room)</p>\n<p>Mysterious Artifact Hammer: Githyanki's under Elfson Tavern.</p>\n<p>AxeBlade of Dawn: Chest inside Rosymorn Monastery (Inquisitor room)</p>\n<p>Murder God's Devout Blade: Sarevok.</p>\n<p>Mammon's Sword of Greed: Chest upstairs inside Devil's Fee.</p>\n<p>The Caustic Mallet: One of the doppelgangers under the Open Hand Temple</p>\n</blockquote>\n<p> </p>",
+    "description": "<h3>[15/10/2026] Now available on consoles!</h3>\n<h2>-----------------------------------------------------------------------------------------------------------------------</h2>\n<p>Not enough weapons with the 'Finesse' tag? </p>\n<p>This mod adds 50 unique weapons that can be used effectively with your DEX modifier.</p>\n<p>The weapons can be found in the tutorial chest (unless you're using a mod that overrides its contents), but they're also placed in semi-thought out places.</p>\n<p> </p>\n<p>(The previous version of the mod included only bludgeoning weapons. That restricition was ditched due to how limiting it was towards what weapons could be created. The weapons from that version are still present, some have been altered/fixed.)</p>\n<p> </p>\n<p><em><strong>DISCLAIMER: The 'new' models in the mod were created from assets already present in the toolkit.</strong></em></p>\n<p> </p>\n<p>Special thanks to the members of the Toolkit Modding section in the Larian discord, in particular <a href=\"https://baldursgate3.game/mods#/u/xiphiasrex/\" target=\"_blank\" rel=\"noopener noreferrer\">@XiphiasRex</a>, @EvilSnail0fDestruktion, @Sukamonn.</p>\n<p>Also a special thanks to my buddy <a href=\"https://www.instagram.com/escutegontcha/\" target=\"_blank\" rel=\"noopener noreferrer\">Gontcha</a>, who doesn't even play the game, but helped me with a few icons.</p>\n<p> </p>\n<p> </p>\n<p>Check out my other mod: <a href=\"https://mod.io/g/baldursgate3/m/b52stimelostweaponry#description\">B52's Timelost Arsenal</a>!</p>\n<h2><strong>-SPOILERS-</strong></h2>\n<p> </p>\n<p>After the tutorial, the weapons can be found in the following places:</p>\n<p> </p>\n<blockquote>\n<p>Bar Mace: Chest in crashed Nautiloid, one corpse in the crash area, shops.</p>\n<p>Iron Whip: Backpack near Abdirak inside the Goblin Camp.</p>\n<p>Dextrous Cultist Branding Iron: Priestess Gut</p>\n<p>Bar Mace +1: Shops, randomized loot drops.</p>\n<p>Chiontar' Flow: Corpse in the Nautiloid Crash Area</p>\n<p>Thrice-Blade: Ogre in the Blighted Village</p>\n<p>Flaming Fist's Arming Sword: Dead Tiefling in Blighted Village</p>\n<p>War-Trick: Minthara</p>\n<p>Militia's Handaxe: Bandit's Outside Crypt.</p>\n<p>Enforcer Electric Club: Blighted Village Chest.</p>\n<p>Dragon's Horns Trident: Skeleton near river, near hyenas/gnolls in Act 1.</p>\n<p>Axe of the Brutish Warlord: Barbarian Duergar near Underdark Raft (Gekh Coal's underling)</p>\n<p>Spine of the Chilling Fiend: Harpy's Nest</p>\n<p>Chattering Skull of the Necromancer: Auntie Ethel</p>\n<p>Foreign Haladie: Locked crate near crashed nautiloid (usually contains leather helmet)</p>\n<p>Blade of the Sacrifical Mage: Gur Hunter's backpack (near Ethel's house)</p>\n<p>Corellon's Guidance: Zhentarim Chest - Goblin Camp</p>\n<p>Icevein Crusher: Filro the Forgotten - Underdark</p>\n<p>Guilded Torch of the Night: Underdark Selunite Outpost</p>\n<p>Goblin King's Scimitar: Chest after Dror Ragzlin Fight.</p>\n<p>Eastern-Lands Katar: Spectator in the Underdark</p>\n<p>Western-Lands Katar: Chest in Waukeen's Rest (Same chest as Hamarhraft).</p>\n<p>Great Saw Sword: Chest in Masonry (Same chest as Helmet of Arcane Acuity)</p>\n<p>Sharrite Ceremonial Blade: Chest in Shar's Spear room. (Library)</p>\n<p>Lolth Loyalist's Arming Sword: Dhourn (Drow near Spectator in the Underdark)</p>\n<p>Bar Mace + 2: Shops, Randomized drops.</p>\n<p>Oakfather's Sickle: Kagha's chest in Druid Grove.</p>\n<p>Weight of the Faithful: Chest in Goblin Camp Prison.</p>\n<p>Brutish Rapier: Herdmaster Skarjall (the one Duergar hitting the Rothé)</p>\n<p>The Maw of Nine Hells: Chest near Nessa (Yurgir's Displacer Beast)</p>\n<p>Crackling Fangs: Reward from Alfira (rescuing Tieflings from Moonrise)</p>\n<p>Watcher's Hook: Crate near elevator inside Steel Watch Foundry and a few Steel Watchers inside and nearby the foundry (the ones patrolling the city don't drop it.)</p>\n<p>Star Mace: Selûne Chest under Stromshore Tabernacle</p>\n<p>Adamantine Hook Blade: Grym (Adamantine Golem)</p>\n<p>Guilded Hook Blade: Chest in W'Wargaz's room.</p>\n<p>Death Knight's Blade: Chest in Ketheric's room (Moonrise Towers)</p>\n<p>High Druid's Thorn Lash: (Chest in Reithwin Tollhouse)</p>\n<p>Thisobald's Elixir Ladle: Thisobald Thorm - Waning Moon.</p>\n<p>Yurgir's Bluntblade: Yurgir - Sharran Temple</p>\n<p>Silvertongue's Shieldbow: Prison Warden in Moonrise Towers.</p>\n<p>Terrible Sickle: Dribbles' doppelganger</p>\n<p>Staff of the Mad Warlock: Mimic inside Moonrise Towers.</p>\n<p>Resonating Glass Blackjack: Nylruna's Chest</p>\n<p>Eldritch Force Scepter: Stormshore Tabernacle - Underground Chests</p>\n<p>Bhaalist Trifecta: Helena Anchev (Orin's Room)</p>\n<p>Mysterious Artifact Hammer: Githyanki's under Elfson Tavern.</p>\n<p>AxeBlade of Dawn: Chest inside Rosymorn Monastery (Inquisitor room)</p>\n<p>Murder God's Devout Blade: Sarevok.</p>\n<p>Mammon's Sword of Greed: Chest upstairs inside Devil's Fee.</p>\n<p>The Caustic Mallet: One of the doppelgangers under the Open Hand Temple</p>\n</blockquote>\n<p> </p>",
     "date_added": 1748130138,
-    "date_updated": 1795459650,
+    "date_updated": 1797463164,
     "date_live": 1748131646,
     "visible": 1,
     "status": 1,
@@ -123744,15 +123744,15 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/443c/45522762/crop_100x100/semttulo1.png"
     },
     "modfile": {
-      "id": 8521511,
+      "id": 8621777,
       "mod_id": 4961855,
-      "version": "3.1.2.2",
-      "filename": "finesseblugeonweapons_75888327-afjk.zip",
-      "changelog": "- Fixed an issue where \"Eloquent Archery\" would benefit massively from damage riders.\n- Removed the glowy outline from characters affected by \"Eternal Shillelagh\"",
-      "date_added": 1795459435,
+      "version": "3.1.2.3",
+      "filename": "finesseblugeonweapons_75888327-8bzi.zip",
+      "changelog": "- Changed the spawning spots for the Watcher's Hook to a single crate near the elevator inside the Steel Watcher Foundry and two Steel Watchers.",
+      "date_added": 1797462944,
       "date_updated": 0,
-      "date_scanned": 1795459609,
-      "filesize": 97855879,
+      "date_scanned": 1797463111,
+      "filesize": 97859345,
       "platforms": [
         {
           "platform": "windows",
@@ -123826,7 +123826,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8521511
+        "modfile_live": 8621777
       }
     ]
   },
