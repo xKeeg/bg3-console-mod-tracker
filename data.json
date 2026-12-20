@@ -608,7 +608,7 @@
     "name": "FaerunColors - Dye from Mirror",
     "name_id": "faeruncolors",
     "summary": "Dye every piece of your outfit from the Magic Mirror. 120 Forgotten Realms dyes plus every base-game dye, never used up. Works in your current save.",
-    "description": "<p style=\"text-align:center;\"><img src=\"https://staticdelivery.nexusmods.com/mods/3474/images/3661/3661-1797521050-1921128694.gif\" alt=\"FaerunColors Magic Mirror menu\"></p>\n<p style=\"text-align:center;\"><strong>Open any Magic Mirror, pick a piece of your outfit and dye it. 120 dyes from the Forgotten Realms plus every base-game dye, never used up.</strong></p>\n<p style=\"text-align:center;\"><em>Over 731,000 subscribers on mod.io and 4,500+ endorsements on Nexus. Yay!</em></p>\n<h2>In the mirror</h2>\n<ul>\n<li><strong>Every piece:</strong> helmet, cloak, armour, gloves, boots, camp clothes, camp shoes and underwear.</li>\n<li><strong>My presets:</strong> save four full looks and switch with one click.</li>\n<li><strong>All your dyes:</strong> FaerunColors, Community Requests, the 41 base-game dyes and your other dye mods.</li>\n<li><strong>Controller and multiplayer</strong>, each player with their own gear.</li>\n</ul>\n<p>Look for <strong>FaerunColors · Dyes</strong> under Hair, or press <strong>RB</strong> on a controller.</p>\n<h2>Install</h2>\n<p>In-game Mod Manager, BG3 Mod Manager or Vortex. Works in your current save. <strong>No Script Extender needed.</strong></p>\n<p>Remember you can also preview any dye first in the <a href=\"https://faeruncolors.com\">3D Dye Viewer</a>, where you can also design and request your own.</p>\n<h2>All 120 dyes</h2>\n<p><strong>FaerunColors (71)</strong><br>Absolute, Akadi, Amaunator, Ao, Asmodeus, Astarion, Bahamut, Balduran, Bane, Bastet, Beshaba, Bhaal, Celestian, Corellon, Cyric, Dumathoin, Eilistraee, Eldath, Eltan, The Emperor, Gale Origins, Gargauth, Garl, Gortash, Grumbar, Gruumsh, Halsin, Helm, Hoar, Ilmater, Istishia, Jaheira Origins, Jergal, Karlach Origins, Karsus, Kelemvor, LadyLuck, Laezel Origins, Lathander, Lolth, Loviatar, Mask, Mielikki, Milil, Minthara Origins, Moradin, Myrkul, Mystra, Niké, Oghma, Pelor, Sashelas, Selûne, Shadowheart Origins, Shar, Sharess, Silvanus, Sune, Talona, Talos, Tempus, Tiamat, Torm, Tymora, Tyr, Umberlee, Velsharoon, Vlaakith CLVII, Wyll Origins, Yondalla, Zariel.</p>\n<p><strong>Community Requests (49)</strong><br>Aphrodite, ArchFiend, Arvandor, Bronnal, Dark Urge Origins, Delebrilith, Evereska, Fenmarel, Fulgora, GoldenLady, Graz'zt, Hades, Heartwarder, Hestia, House Eltesh, Ilsensine, JoyBringer, Kereska, Kossuth, Medusa, Mephistopheles, Misruled, Moander, MorningLord, Nox, Nyrulna, Nyx, Orpheus, Persephone, Pharaoh, Piergeiron, Poseidon, Sardior, Shaundakul, Szass Tam, Tasha, Tchazzar, Titania, Vecna, Vengeance, Venus, Vhaeraun, Wayfarer, Wonderbringer, Yeenoghu, Zar'el, Zerthimon, Zeus, Zhentarim.</p>\n<p><strong>Where to find the dye bags</strong><br>Mirror Options, the tutorial chest, and Arron (Emerald Grove), Grat (Goblin Camp), Blurg (Underdark), Talli (Last Light Inn), Lann Tarv (Moonrise Towers) and Zara the Mummy (Circus of the Last Days). You can turn off the merchants and the tutorial chest in Options. To uninstall, destroy every FaerunColors item first.</p>\n<p><strong>Not on your console yet?</strong> Console and Mac builds go through Larian's review, so they can arrive a little after PC.</p>\n<h2>For modders</h2>\n<p><strong>Show your dyes in the Extra Dyes section<br></strong><br>The Extra Dyes section already lists any dye the party carries or keeps in the camp chest.<br><br>To list your dyes even before the player gets them, add this to your mod's <span style=\"font-family:'Courier New';\">Stats/Generated/TreasureTable.txt</span>, with one subtable per dye (use your dye's Object stat name after <span style=\"font-family:'Courier New';\">I_</span>):</p>\n<pre><code>new treasuretable \"FaerunColors_ExtraDyes\"<br>CanMerge 1<br>new subtable \"-1\"<br>object category \"I_OBJ_Dye_MyDye_01\",1,0,0,0,0,0,0,0<br>new subtable \"-1\"<br>object category \"I_OBJ_Dye_MyDye_02\",1,0,0,0,0,0,0,0</code></pre>\n<p>It works in any load order. Players never get these items because FaerunColors only reads the table to know your dyes exist. <br>If FaerunColors is not installed, nothing uses the table.<br><br><strong>Open the FaerunColors menu from your own mirror</strong><br>If your mod opens the appearance mirror itself (from a spell, a hotbar ability or <span style=\"font-family:'Courier New';\">StartChangeAppearance</span>), call this right after opening it.<br><br>With Script Extender:</p>\n<pre><code>Osi.StartChangeAppearance(character)<br>if Osi.PROC_FaerunColors_OpenMirror then Osi.PROC_FaerunColors_OpenMirror(character) end</code></pre>\n<p>In Osiris (story) only, with FaerunColors as a dependency:</p>\n<pre><code>StartChangeAppearance(_Character);<br>PROC_FaerunColors_OpenMirror(_Character);</code></pre>\n<p>The FaerunColors · Dyes button then works as it does with the Magic Mirror.</p>\n<p>English and Spanish built in, with community translations into French, German, Japanese, Korean, Russian, Chinese and Turkish.</p>\n<p><strong>Many of these dyes started as player requests. Thank you.</strong></p>\n<p style=\"text-align:center;\">FaerunColors is free and will stay free.</p>\n<p style=\"text-align:center;\">My loyal companion Sombra has hip dysplasia and needs ongoing and expensive medication. If you enjoy the mod, you can support me on <a href=\"https://ko-fi.com/techroot\">Ko-fi</a>.</p>\n<p style=\"text-align:center;\"><a href=\"https://ko-fi.com/techroot\"><img src=\"https://staticdelivery.nexusmods.com/mods/3474/images/3661/3661-1797521421-1757358288.jpg\" alt=\"Sombra\"></a> <br><a href=\"https://ko-fi.com/techroot\"><img src=\"https://storage.ko-fi.com/cdn/brandasset/kofi_s_tag_dark.png\" alt=\"Support me on Ko-fi\"></a></p>",
+    "description": "<p style=\"text-align:center;\"><img src=\"https://staticdelivery.nexusmods.com/mods/3474/images/3661/3661-1797521050-1921128694.gif\" alt=\"FaerunColors Magic Mirror menu\"></p>\n<p style=\"text-align:center;font-size:1.2em;\"><strong>Open any Magic Mirror, pick a piece of your outfit and dye it. 120 dyes from the Forgotten Realms plus every base-game dye, never used up.</strong></p>\n<p style=\"text-align:center;\"><em>Over 731,000 subscribers on mod.io and 4,500+ endorsements on Nexus. Yay!</em></p>\n<blockquote>\n<h3><span style=\"color:#e8a33d;\">Playing on PlayStation, Xbox or Mac?</span></h3>\n<p><strong>Larian has to review, validate and approve every mod update before it is released on consoles and Mac.</strong> PC gets each update first, and the console and Mac version goes live as soon as Larian approves it. The timing depends on Larian's review, so I can't release it any sooner.</p>\n<p>Thank you to everyone who has reached out to ask about it.</p>\n</blockquote>\n<h2><span style=\"color:#c19a5b;\">In the mirror</span></h2>\n<ul>\n<li><strong>Every piece:</strong> helmet, cloak, armour, gloves, boots, camp clothes, camp shoes and underwear.</li>\n<li><strong>My presets:</strong> save four full looks and switch with one click.</li>\n<li><strong>All your dyes:</strong> FaerunColors, Community Requests, the 41 base-game dyes and your other dye mods.</li>\n<li><strong>Controller and multiplayer</strong>, each player with their own gear.</li>\n</ul>\n<p>Look for <strong>FaerunColors · Dyes</strong> under Hair, or press <strong>RB</strong> on a controller.</p>\n<h2><span style=\"color:#c19a5b;\">Install</span></h2>\n<p>In-game Mod Manager, BG3 Mod Manager or Vortex. Works in your current save. <strong>No Script Extender needed.</strong></p>\n<p>Remember you can also preview any dye first in the <a href=\"https://faeruncolors.com\">3D Dye Viewer</a>, where you can also design and request your own.</p>\n<h2><span style=\"color:#c19a5b;\">All 120 dyes</span></h2>\n<p><strong><span style=\"color:#dcc7a1;\">FaerunColors (71)</span></strong><br>Absolute, Akadi, Amaunator, Ao, Asmodeus, Astarion, Bahamut, Balduran, Bane, Bastet, Beshaba, Bhaal, Celestian, Corellon, Cyric, Dumathoin, Eilistraee, Eldath, Eltan, The Emperor, Gale Origins, Gargauth, Garl, Gortash, Grumbar, Gruumsh, Halsin, Helm, Hoar, Ilmater, Istishia, Jaheira Origins, Jergal, Karlach Origins, Karsus, Kelemvor, LadyLuck, Laezel Origins, Lathander, Lolth, Loviatar, Mask, Mielikki, Milil, Minthara Origins, Moradin, Myrkul, Mystra, Niké, Oghma, Pelor, Sashelas, Selûne, Shadowheart Origins, Shar, Sharess, Silvanus, Sune, Talona, Talos, Tempus, Tiamat, Torm, Tymora, Tyr, Umberlee, Velsharoon, Vlaakith CLVII, Wyll Origins, Yondalla, Zariel.</p>\n<p><strong><span style=\"color:#dcc7a1;\">Community Requests (49)</span></strong><br>Aphrodite, ArchFiend, Arvandor, Bronnal, Dark Urge Origins, Delebrilith, Evereska, Fenmarel, Fulgora, GoldenLady, Graz'zt, Hades, Heartwarder, Hestia, House Eltesh, Ilsensine, JoyBringer, Kereska, Kossuth, Medusa, Mephistopheles, Misruled, Moander, MorningLord, Nox, Nyrulna, Nyx, Orpheus, Persephone, Pharaoh, Piergeiron, Poseidon, Sardior, Shaundakul, Szass Tam, Tasha, Tchazzar, Titania, Vecna, Vengeance, Venus, Vhaeraun, Wayfarer, Wonderbringer, Yeenoghu, Zar'el, Zerthimon, Zeus, Zhentarim.</p>\n<p><strong><span style=\"color:#dcc7a1;\">Where to find the dye bags</span></strong><br>Mirror Options, the tutorial chest, and Arron (Emerald Grove), Grat (Goblin Camp), Blurg (Underdark), Talli (Last Light Inn), Lann Tarv (Moonrise Towers) and Zara the Mummy (Circus of the Last Days). You can turn off the merchants and the tutorial chest in Options. To uninstall, destroy every FaerunColors item first.</p>\n<p>English and Spanish built in, with community translations into French, German, Japanese, Korean, Russian, Chinese and Turkish.</p>\n<p><strong>Many of these dyes started as player requests. Thank you.</strong></p>\n<p style=\"text-align:center;color:#a89f8c;\">FaerunColors is free and will stay free.</p>\n<p style=\"text-align:center;color:#a89f8c;\">My loyal companion Sombra has hip dysplasia and needs ongoing and expensive medication. If you enjoy the mod, you can support me on <a href=\"https://ko-fi.com/techroot\">Ko-fi</a>.</p>\n<p style=\"text-align:center;\"><a href=\"https://ko-fi.com/techroot\"><img src=\"https://staticdelivery.nexusmods.com/mods/3474/images/3661/3661-1797521421-1757358288.jpg\" alt=\"Sombra\"></a> <br><a href=\"https://ko-fi.com/techroot\"><img src=\"https://storage.ko-fi.com/cdn/brandasset/kofi_s_tag_dark.png\" alt=\"Support me on Ko-fi\"></a></p>\n<hr>\n<h3><span style=\"color:#c19a5b;\">For modders only. 👇 </span></h3>\n<p style=\"font-size:0.9em;\"><strong><span style=\"color:#dcc7a1;\">Show your dyes in the Extra Dyes section</span><br></strong><br>The Extra Dyes section already lists any dye the party carries or keeps in the camp chest.<br><br>To list your dyes even before the player gets them, add this to your mod's <span style=\"font-family:'Courier New';\">Stats/Generated/TreasureTable.txt</span>, with one subtable per dye (use your dye's Object stat name after <span style=\"font-family:'Courier New';\">I_</span>):</p>\n<pre><code>new treasuretable \"FaerunColors_ExtraDyes\"<br>CanMerge 1<br>new subtable \"-1\"<br>object category \"I_OBJ_Dye_MyDye_01\",1,0,0,0,0,0,0,0<br>new subtable \"-1\"<br>object category \"I_OBJ_Dye_MyDye_02\",1,0,0,0,0,0,0,0</code></pre>\n<p style=\"font-size:0.9em;\">It works in any load order. Players never get these items because FaerunColors only reads the table to know your dyes exist. <br>If FaerunColors is not installed, nothing uses the table.<br><br><strong><span style=\"color:#dcc7a1;\">Open the FaerunColors menu from your own mirror</span></strong><br>If your mod opens the appearance mirror itself (from a spell, a hotbar ability or <span style=\"font-family:'Courier New';\">StartChangeAppearance</span>), call this right after opening it.<br><br>With Script Extender:</p>\n<pre><code>Osi.StartChangeAppearance(character)<br>if Osi.PROC_FaerunColors_OpenMirror then Osi.PROC_FaerunColors_OpenMirror(character) end</code></pre>\n<p style=\"font-size:0.9em;\">In Osiris (story) only, with FaerunColors as a dependency:</p>\n<pre><code>StartChangeAppearance(_Character);<br>PROC_FaerunColors_OpenMirror(_Character);</code></pre>\n<p style=\"font-size:0.9em;\">The FaerunColors · Dyes button then works as it does with the Magic Mirror.</p>",
     "date_added": 1719649792,
     "date_updated": 1797526705,
     "date_live": 1719649835,
@@ -59855,7 +59855,7 @@
     "summary": "Students of ancient elven spellcasting techniques, duskblades blur the line between spellcasters and warriors, marrying the power of magic with combat prowess.",
     "description": "<p><strong>Hit points</strong></p>\n<p>At Level 1: 8 + Constitution Modifier</p>\n<p>At Higher Levels: 5 + Constitution Modifier</p>\n<p> </p>\n<p><strong>Proficiencies</strong></p>\n<p>Saving Throws: Constitution, Intelligence</p>\n<p>Equipment: Simple Weapons, Martial Weapons, Light Armour, Medium Armour (Level 4), Heavy Armour (Level 7, Selected Subclass), Shields (Level 7)</p>\n<p>Skills (Choose 2): Arcana, Athletics, History, Insight, Investigation, Nature, Religion</p>\n<p> </p>\n<p><strong>Spellcasting</strong></p>\n<p>Spellcasting Ability: Intelligence (Known spells are always prepared, cannot learn spells from scrolls)</p>\n<p>Multiclass Spell Progression: 3/4</p>\n<p> </p>\n<p>See attached media for class, subclass, and feature descriptions.</p>",
     "date_added": 1728764634,
-    "date_updated": 1793104007,
+    "date_updated": 1797758970,
     "date_live": 1728767493,
     "visible": 1,
     "status": 1,
@@ -59869,15 +59869,15 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/1e98/37197746/crop_100x100/duskblade.1.png"
     },
     "modfile": {
-      "id": 8186685,
+      "id": 8637999,
       "mod_id": 4407068,
-      "version": "1.0.339.0",
-      "filename": "duskblade_0b9fe8cc-f707-9980-c-92bc.zip",
-      "changelog": "- Updated Arcane Momentum subclass feature",
-      "date_added": 1788760956,
+      "version": "1.0.340.0",
+      "filename": "duskblade_0b9fe8cc-f707-9980-c-1i4h.zip",
+      "changelog": "- Updated Improved Toughness and Superior Toughness progression descriptions and feature descriptions",
+      "date_added": 1797758921,
       "date_updated": 0,
-      "date_scanned": 1788760987,
-      "filesize": 10097236,
+      "date_scanned": 1797758948,
+      "filesize": 10097868,
       "platforms": [
         {
           "platform": "windows",
@@ -59885,15 +59885,15 @@
         },
         {
           "platform": "mac",
-          "status": 1
+          "status": 0
         },
         {
           "platform": "xboxseriesx",
-          "status": 1
+          "status": 0
         },
         {
           "platform": "ps5",
-          "status": 1
+          "status": 0
         }
       ]
     },
@@ -59958,10 +59958,6 @@
     ],
     "platforms": [
       {
-        "platform": "windows",
-        "modfile_live": 8186685
-      },
-      {
         "platform": "mac",
         "modfile_live": 8186685
       },
@@ -59972,6 +59968,10 @@
       {
         "platform": "ps5",
         "modfile_live": 8186685
+      },
+      {
+        "platform": "windows",
+        "modfile_live": 8637999
       }
     ]
   },
@@ -144944,10 +144944,10 @@
     "game_id": 6715,
     "name": "Brutal Difficulty",
     "name_id": "brutaldifficulty",
-    "summary": "A new combat difficulty built on top of tactician withÂ Nightmare difficulty AI and brand new mechanics.",
+    "summary": "A new combat difficulty built on top of tactician with Nightmare difficulty AI and brand new mechanics.",
     "description": "<h2>Features</h2>\n<p>A new combat difficulty built on top of tactician with <a href=\"https://mod.io/g/baldursgate3/m/nightmare-difficulty\">Nightmare difficulty AI</a> and brand new mechanics. The AI modifiers are not the same, I will adjust it based on feedback an might integrate it into the original mod.</p>\n<h2><strong>How to Install</strong></h2>\n<p>Simple plug and play. <strong>When installed mid save</strong>, <strong>might have to change difficulty to refresh modifiers</strong>.</p>\n<h2><strong>Compatibility</strong></h2>\n<p>Compatible with patch 8.</p>\n<p>Works well with other combat related mods that increase enemy resources or add new spells.</p>\n<h2>Future plans</h2>\n<p>If one of the features feels unbalanced or you have an advice for making the game more difficult by tuning certain mechanics, feel free to give your feedback! Let's build something amazing together for the community!</p>\n<p>If you'd like to support me, visit <a href=\"https://coff.ee/robertzi75n\">Buy me a coffee</a> and/or check out my other mods!</p>\n<p> </p>\n<h2><strong>Changes</strong>:</h2>\n<ul>\n<li><strong>The mod is meant to be played on tactician combat difficulty </strong>(same as on Honour mode)\n<ul>\n<li>Inspecting enemies must reveal the new passives. If you see them, the mod is working.</li>\n</ul>\n</li>\n<li>In general, enemies get the following modifiers:\n<ul>\n<li>HP bonus increased from 30% to 50%</li>\n<li>+1 to AC</li>\n<li>+2 to hit and SpellSaveDC (as in vanilla)</li>\n</ul>\n</li>\n<li>New enemy passives that scale with level:\n<ul>\n<li>Adrenaline<br>\n<ul>\n<li>When this creature is reduced below 75% of its maximum hit points, it gains +1 to attack rolls. When reduced below 50% of its maximum hit points, it gains +2 to attack rolls instead.</li>\n</ul>\n</li>\n<li>Prey on the Weak\n<ul>\n<li>When this creature scores a critical hit or is targeted by a critical miss, it gains 1d8 + Proficiency Bonus temporary hit points and deals bonus damage equal to its Proficiency Bonus on all attacks. This empowerment lasts until the temporary hit points are depleted.</li>\n<li>Works like a moral boost</li>\n</ul>\n</li>\n</ul>\n</li>\n<li>New Mechanic: Exhaustion (from 2024 PHB)\n<ul>\n<li>Each time a character is downed in combat, they gain 1 level of Exhaustion upon revival.</li>\n<li>Exhaustion is cumulative and imposes the following penalties:\n<ul>\n<li> D20 Test rolls are reduced by 2 times your Exhaustion level, and Speed is reduced by 5 feet times your Exhaustion level.</li>\n</ul>\n</li>\n<li>A character dies if their Exhaustion level reaches 6.</li>\n<li>Exhaustion levels are removed by Long Rest, Short Rest removes it's duration by 1\n<ul>\n<li>Works with Song of Rest, Angelic Slumber potions</li>\n</ul>\n</li>\n<li>This might look too harsh at first, but it will make tactical thinking and Long Rest more important than ever.</li>\n</ul>\n</li>\n<li>Downed status was updated:\n<ul>\n<li>As in 2024 PHB, picking up a downed character also restores action points</li>\n<li>Meant to balance out Exhaustion</li>\n</ul>\n</li>\n<li>Spellcasting was updated:\n<ul>\n<li>As in 2024 PHB, you can only cast one Spell with a Spell Slot per Turn</li>\n<li>Spell from items, feats, features, etc that does not require a Spell Slot cast, are unaffected.</li>\n<li><strong>This is an optional feature, can be disabled in using the toggleable passive</strong></li>\n</ul>\n</li>\n<li>Ritual Spells:\n<ul>\n<li>Some spells got their ritual tag removed to align with the 2024 PHB</li>\n<li>Jump, Longstrider, Feather Fall, Detect Thoughts, Speak with Dead</li>\n</ul>\n</li>\n<li>Summon spells require concentration as in 2024 PHB\n<ul>\n<li>Updated spells: <a title=\"\" href=\"https://bg3.wiki/wiki/Conjure_Elemental\">Conjure Elemental</a>, <a title=\"Conjure Minor Elemental\" href=\"https://bg3.wiki/wiki/Conjure_Minor_Elemental\">Conjure Minor Elemental</a>, <a title=\"Conjure Woodland Being\" href=\"https://bg3.wiki/wiki/Conjure_Woodland_Being\">Conjure Woodland Being</a>, <a title=\"Create Undead\" href=\"https://bg3.wiki/wiki/Create_Undead\">Create Undead</a>, <a title=\"\" href=\"https://bg3.wiki/wiki/Planar_Ally\">Planar Ally</a>, <a title=\"Sights of the Seelie: Summon Deva\" href=\"https://bg3.wiki/wiki/Sights_of_the_Seelie:_Summon_Deva\">Sights of the Seelie: Summon Deva</a> </li>\n</ul>\n</li>\n<li>Shadow Blade\n<ul>\n<li>Requires concentration as in 2014 PHB, lasts 10 turns.</li>\n</ul>\n</li>\n<li>Initiative die was changed to d20 from d4 as in tabletop\n<ul>\n<li>Should make the game more balanced, because the Initiative boosts are meant to be used in a d20 system.</li>\n</ul>\n</li>\n<li>Heavy weapons and armor require at least 13 Strength or Dexterity to use properly as in 2024 PHB\n<ul>\n<li>Disadvantage on attacks and/or Movement Speed is Halved unless the requirements are met</li>\n<li>Disabled for NPCs</li>\n</ul>\n</li>\n<li>Weight of barrels were increase to limit barrelmancy</li>\n</ul>",
     "date_added": 1757352024,
-    "date_updated": 1796910611,
+    "date_updated": 1797757343,
     "date_live": 1757352404,
     "visible": 1,
     "status": 1,
@@ -144961,15 +144961,15 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/8b8a/41458926/crop_100x100/bravo.jpg"
     },
     "modfile": {
-      "id": 8593280,
+      "id": 8637934,
       "mod_id": 5224295,
-      "version": "2.5.0.6",
-      "filename": "brutaldifficulty_88b67339-3ed0-diwj.zip",
-      "changelog": "Fixed Longstrider not applying its status.\nRemoved ritual tag from certain spells that are not rituals in 2024 phb.",
-      "date_added": 1796910442,
+      "version": "2.6.0.1",
+      "filename": "brutaldifficulty_88b67339-3ed0-anp4.zip",
+      "changelog": "Removed Prey on the Weak triggering on Critical Misses, as it has no effect on casters who force saving throws.",
+      "date_added": 1797757225,
       "date_updated": 0,
-      "date_scanned": 1796910454,
-      "filesize": 1621125,
+      "date_scanned": 1797757235,
+      "filesize": 1621124,
       "platforms": [
         {
           "platform": "windows",
@@ -144977,15 +144977,15 @@
         },
         {
           "platform": "mac",
-          "status": 3
+          "status": 0
         },
         {
           "platform": "xboxseriesx",
-          "status": 3
+          "status": 0
         },
         {
           "platform": "ps5",
-          "status": 3
+          "status": 0
         }
       ]
     },
@@ -145063,7 +145063,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8593280
+        "modfile_live": 8637934
       }
     ]
   },
