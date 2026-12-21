@@ -9206,7 +9206,7 @@
       "name_id": "miahtrt",
       "username": "MiahTRT",
       "profile_url": "https://mod.io/u/miahtrt",
-      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/83e6a1d91adcfbee5661f7ff66cf2d9.jpg"
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/2026pfp_default.png"
     },
     "modfile": {
       "id": 5453810,
@@ -9397,7 +9397,7 @@
       "name_id": "miahtrt",
       "username": "MiahTRT",
       "profile_url": "https://mod.io/u/miahtrt",
-      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/83e6a1d91adcfbee5661f7ff66cf2d9.jpg"
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/2026pfp_default.png"
     },
     "modfile": {
       "id": 5457980,
@@ -10131,7 +10131,7 @@
       "name_id": "miahtrt",
       "username": "MiahTRT",
       "profile_url": "https://mod.io/u/miahtrt",
-      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/83e6a1d91adcfbee5661f7ff66cf2d9.jpg"
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/2026pfp_default.png"
     },
     "modfile": {
       "id": 5466477,
@@ -17119,7 +17119,7 @@
       "name_id": "miahtrt",
       "username": "MiahTRT",
       "profile_url": "https://mod.io/u/miahtrt",
-      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/83e6a1d91adcfbee5661f7ff66cf2d9.jpg"
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/2026pfp_default.png"
     },
     "modfile": {
       "id": 6594938,
@@ -53227,7 +53227,7 @@
       "name_id": "miahtrt",
       "username": "MiahTRT",
       "profile_url": "https://mod.io/u/miahtrt",
-      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/83e6a1d91adcfbee5661f7ff66cf2d9.jpg"
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/f199/27843568/crop_100x100/2026pfp_default.png"
     },
     "modfile": {
       "id": 5634348,
@@ -86980,7 +86980,7 @@
     "summary": "The unofficial community bug fix mod - Over 2000 fixes!",
     "description": "<p>The unofficial community bug fix mod - <strong>Over 2000 fixes!</strong></p>\n<p>Special thanks to <em>Studdmuffinn101</em>, <em>JuuM</em>, <em>XiphiasRex</em>, <em>Ramzilla95</em>, <em>LostSoul, </em><em>Bert, joow, MaxStrengthWizard, </em>and the <em>bg3.wiki team</em> for all of their contributions.<br><br>A very special \"thank you\" to the following users who have provided translations for the mod:<br>bodenfrost - Deutsch<br>kon4arich - Русский<br>ZorkyNinja - українська<br>Fuyou1066 - 汉语/漢語<br>Giacogiac - Français<br>MarcoReckless - Italiano<br>Meto - Español<br>Nyxveilithra and Vituperioso - Português<br>Ahdarugo - 한국어<br><br><strong>Items, Attacks, Spells, Conditions, Classes, Feats, Passives, Reactions, NPCs, Animations, Scripts, and more </strong><br><br>The changelog has long exceeded the size available for display through mod.io, and as such players are encouraged to view the full changelog at <a href=\"https://tinyurl.com/itemandspell\">https://tinyurl.com/itemandspell</a></p>\n<p>https://docs.google.com/document/d/e/2PACX-1vTJzk9BI3wB2f7ZVDkQYj-SzuhgGuMc5UvVBoW25cRAjy9NAwhXSd9a2fRgl2so7TDDHtuCp5Eny0ug/pub<br><br>Looking for dialogue fixes? Check out <a href=\"https://www.nexusmods.com/baldursgate3/mods/15125\">Lesser Restoration</a> from HyperspaceTowel on NexusMods!</p>",
     "date_added": 1734434091,
-    "date_updated": 1797090119,
+    "date_updated": 1797884861,
     "date_live": 1734434224,
     "visible": 1,
     "status": 1,
@@ -86994,15 +86994,15 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/385f/35732109/crop_100x100/1000004912.png"
     },
     "modfile": {
-      "id": 8601847,
+      "id": 8646111,
       "mod_id": 4561805,
-      "version": "4.9.2.2",
-      "filename": "itembugfix_010e73d5-9342-e528-0swr.zip",
-      "changelog": "- All player character reactions that modify the character's attacks/spells are now correctly usable when attacking/casting from Invisibile\n- Tharchiate Vigour is no longer lost when respeccing at Withers\n- Enhance Ability: Bear's Endurance is no longer lost when losing the temporary HP, and will still provide advantage on Constitution checks even when the recipient has a higher source of temporary HP\n- Aspect of the Beast: Crocodile now correctly checks for electrified water, electrified blood, and poison surfaces\n- Prior changes to Amulet of Elemental Torment 'Nature's Vengeance' reverted",
-      "date_added": 1797090100,
+      "version": "4.10.1.2",
+      "filename": "itembugfix_010e73d5-9342-e528-eu9w.zip",
+      "changelog": "- Characters affected by a disguise or Starry Form now correctly appear in dialogues (special thanks to Bert for discovering the cause and for the code collaboration)\n- A safeguard has been added to the Lae'zel duel script to help make sure the dialogue triggers after the fight even if she was downed during it (special thanks to quaris and SlimX for finding the problem in the code)\n- Portent dice substitutions should now correctly interact with 1 and 20 dice values, Portents should now correctly be gained when leveling up into Expert Divination or when completing two Prophecies at the same time, and Portents should now correctly be consumed outside of turn-based combat (thanks to Bert for providing the fixes)\n- Iron Mind now uses its correct icon\n- Agile Guardian no longer incorrectly has two Archery passives in Tactician difficulty and above\n- Robust Guardian no longer incorrectly has two Duelling passives in Tactician difficulty and above\n- Improvement to scripting which automatically toggles off passives which provide bonuses to Ability Checks when beginning dialogue\n  -- Passives which were automatically toggled off will be automatically toggled on when leaving dialogue\n- Minor improvement to very old Illusion_Disappear fix (one of the mod's earliest fixes!)\n- Slayer form now plays a sound effect when dropping for dialogues\n- Prior changes to Slayer: Multiattack reverted\n- Review of prior Mage Hand Legerdemain changes\n  -- Helping Hand is now simply Help, and has a functioning animation\n  -- Spectral Grasp is now Pick Up, and behaves like the Pick Up menu context available to non-summon characters\n  -- Knock has been removed\n  -- Invisibility is now only automatically regained when seen by a non-enemy upon summoning (purely a bug fix now)\n  -- Invisibility is again removed when the Mage Hand moves something",
+      "date_added": 1797884823,
       "date_updated": 0,
-      "date_scanned": 1797090112,
-      "filesize": 2309283,
+      "date_scanned": 1797884830,
+      "filesize": 2324131,
       "platforms": [
         {
           "platform": "windows",
@@ -87116,7 +87116,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8601847
+        "modfile_live": 8646111
       }
     ]
   },
@@ -118828,7 +118828,7 @@
     "summary": "A combination of Fade's Equipment Distribution and all the Class Equipment Packs.",
     "description": "<p>Experience all of Fade's Equipment mods in one convenient package! This combined mod includes Fade's Equipment Distribution and all class-specific equipment mods (excluding Gifts of the Absolute). In version 1.0.0.18, the Distribution system was re-written and is now compatible with any mod that edits RootTemplates. Additionally, a Togglable Randomizer was added in 1.0.0.18. This will only randomize items added from this mod (Randomizing may cause you to get duplicate items).<br>Enjoy translated versions in Chinese, Korean, Brazilian Portuguese, Russian, French, Japanese, and Spanish. </p>\n<p><strong>Translation Credits:</strong> <br>Chinese Translations by <a href=\"https://next.nexusmods.com/profile/yangyangmeiiii?gameId=3474\">yangyangmei</a><br>Russian Translations by <a href=\"https://mod.io/u/snk777/\">SNK777</a><br>Korean Translations by <a href=\"https://www.nexusmods.com/profile/Eolaloe?gameId=3474\">Eolaloe</a><br>Brazilian Portuguese by <a href=\"https://next.nexusmods.com/profile/kaironn2\">kaironn2</a><br>Spanish Translations by <a href=\"https://next.nexusmods.com/profile/Sokrof2\">Sokrof2</a><br>French Translations by <a href=\"https://www.nexusmods.com/profile/moonreveur?gameId=3474\">moonreveur</a><br>Japanese Translations by <a href=\"https://www.nexusmods.com/profile/hawchangJA\">hawchangJA</a><br>Turkish Translations by <a href=\"https://www.nexusmods.com/profile/tarikagl?gameId=3474\">tarikagl1</a><br>Ukrainian Translations by <a href=\"https://www.nexusmods.com/profile/Kimi3077?gameId=3474\">Kimi3077</a></p>\n<p> </p>\n<p><strong>List of all item locations with images - <a href=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vThKpJZeUVZIp_mBGlPRUV9blJFcpNH7hJnDh82T46-R7YAM892mmtvKRh9HaqLzClPP3FtTezsLV9u/pubhtml\">Link</a></strong></p>\n<p><br><strong>A:</strong> You can do this. However, the changes will not apply to locations you have already visited, as the static loot lists for them have already been generated. The traders you visit will also have predetermined loot (But it is still possible to get the items from traders, their inventory refreshes every 2-3 long rests).<br><br></p>\n<ul>\n<li>This mod includes: Fade's Equipment Distribution, Unarmed and Upgraded, Faith and Fortitude, Grove and Growl, Beast and Bow, Wands and Weave, Song and Steel, Pact and Power, Veil and Venom, Rage and Resilience, Might and Metal, Oath and Order, and Chaos and Control.</li>\n<li><u><strong>If you download this mod, do <span style=\"color:#ff0000;\">NOT</span> have the other mods that are included in the mod enabled.</strong></u> - If this mod is being disabled its because you have the individual FED mod installed...</li>\n<li>If you switch Fade's Equipment Distribution for Fade's Equipment Distribution AIO in the middle of a playthrough, it will duplicate items for the Act you are in.</li>\n</ul>\n<p> </p>\n<p><strong>Compatibility:</strong></p>\n<ul>\n<li>Mods that change the base game stats such as DnD 5.5e All-in-One BEYOND, and BG3 - Chocolate Edition may cause some items to function incorrectly.</li>\n<li>No other known compatibility conflicts as of version 1.0.0.18. <br><br>\n<p style=\"text-align:center;\">Join my Discord Server!<br><a href=\"https://discord.gg/ggEqVkVQjG\"><img src=\"https://i.ibb.co/5hgC28yD/Faded-Dice-Icon.png\" alt=\"Faded-Dice-Icon.png\"></a><br>Buy me a coffee 💜</p>\n<div style=\"text-align:center;\"><a href=\"https://ko-fi.com/graphicfade/donate\"><img src=\"https://i.imgur.com/mnuuR3n.png\" alt=\"mnuuR3n.png\"></a><br><br><a href=\"https://www.paypal.com/donate/?business=DRQMZJW4GLNNG&amp;no_recurring=0%C2%A4cy_code=USD\"><img src=\"https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif\" alt=\"btn_donate_LG.gif\"></a></div>\n<p> </p>\n<p>Equipment --- <a href=\"https://mod.io/g/baldursgate3/m/fades-equipment-distribution-fed\">Fade's Equipment Distribution</a><br><a href=\"https://mod.io/g/baldursgate3/m/fades-equipment-distribution-aio\">Fade's Equipment Distribution AIO</a><br><a href=\"https://mod.io/g/baldursgate3/m/gifts-of-the-absolute-branded-equipment\">Gifts of the Absolute: Branded Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/unarmed-and-upgraded-monk-equipment\">Unarmed and Upgraded: Monk Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/faith-and-fortitude-cleric-equipment\">Faith and Fortitude: Cleric Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/grove-and-growl-druid-equipment\">Grove and Growl: Druid Equipment</a> <br><a href=\"https://mod.io/g/baldursgate3/m/beast-and-bow-ranger-equipment\">Beast and Bow: Ranger Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/wands-and-weave-wizard-equipment\">Wands and Weave: Wizard Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/song-and-steel-bard-equipment\">Song and Steel: Bard Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/pact-and-power-warlock-equipment\">Pact and Power: Warlock Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/veil-and-venom-rogue-equipment\">Veil and Venom: Rogue Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/rage-and-resilience-barbarian-equipment\">Rage and Resilience: Barbarian Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/might-and-metal-fighter-equipment\">Might and Metal: Fighter Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/chaos-and-control-sorcerer-equipment\">Chaos and Control: Sorcerer Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/oath-and-order-paladin-equipment\">Oath and Order: Paladin Equipment</a><br><a href=\"https://mod.io/g/baldursgate3/m/fades-assorted-treasure-expansion#description\">Fade's Assorted Treasure Expansion</a></p>\n<p> </p>\nSpells ---<br><a href=\"https://mod.io/g/baldursgate3/m/unholy-smite-empowering-oathbreakers\">Unholy Smite for Oathbreakers</a><br><a href=\"https://mod.io/g/baldursgate3/m/beyond-divine-smite\">Beyond Divine Smite</a><br><br>Visuals ---<br><a href=\"https://mod.io/g/baldursgate3/m/shadow-cursed-nimbus#description\">Shadow-Cursed Nimbus (Hound of Ill Omen Recolor)</a><br><a href=\"https://mod.io/g/baldursgate3/m/nimbus-recolored#description\">Nimbus Recolored (Hound of Ill Omen Recolor)</a><br><a href=\"https://mod.io/g/baldursgate3/m/scratch-recolored-husky#description\">Scratch Recolored: Husky</a><br><br>Quality of Life ---<br><a href=\"https://mod.io/g/baldursgate3/m/improved-pickpocketing\">Improved Pickpocketing</a><br><a href=\"https://mod.io/g/baldursgate3/m/fair-trade-in-faerun\">Fair Trade in Faerûn</a><br><a href=\"https://mod.io/g/baldursgate3/m/tutorial-chest-original-inventory\">Tutorial Chest - Original Inventory</a><br><a href=\"https://mod.io/g/baldursgate3/m/fed-camp-chest#description\">Fade's Camp Chest</a><br><a href=\"https://mod.io/g/baldursgate3/m/simply-more-gold-2x#description\">Simply More Gold (2x)</a><br><br>Gameplay ---<br><a href=\"https://mod.io/g/baldursgate3/m/early-access-illithid-powers-restored#description\">Early Access Illithid Powers Restored</a><br><a href=\"https://mod.io/g/baldursgate3/m/leader-homebrew-class#description\">Leader Homebrew Class</a><br><a href=\"https://mod.io/g/baldursgate3/m/sorcerer-subclass-conflagrant-soul#description\">Sorcerer Subclass - Conflagrant Soul</a></li>\n</ul>",
     "date_added": 1746390180,
-    "date_updated": 1797822901,
+    "date_updated": 1797872986,
     "date_live": 1746391440,
     "visible": 1,
     "status": 1,
@@ -118842,15 +118842,15 @@
       "profile_img_100x100_url": "https://assets.modcdn.io/images/placeholder/avatar_100x100.png"
     },
     "modfile": {
-      "id": 8642465,
+      "id": 8333332,
       "mod_id": 4918115,
-      "version": "1.0.0.25",
-      "filename": "xfed_aio_af330e86-7335-b20c-ce-63kp.zip",
-      "changelog": "Should be safe to update mid-playthrough.\n• Fixed compatibility for Transmuted Spell.\n• Wings of Faith - Soaring Faith can now target allies.\n• Windsinger Steps - Reworked to better suit Monks.\n• Helm of the Holy Crusader now has a fallback drop location.\n• Handaxe of Primal Fury now has a fallback drop location.\n• Beastbane Gauntlets now has a fallback drop location.\n• Greaves of Searing Light now has a fallback drop location.\n• Band of the Displaced Hunter now has a fallback reward if you free Shadow-Whiskers without fighting her.\n• The randomizer will now work for companions on containers and traders (Previously only randomized with tav/host).\n• Fixed rare cases where duplicate items could drop while randomizing.\n• Fixed NPCs dropping duplicate loot if they die more than once (such as Spore Servants).\n• Fixed missing loot when pickpocketing NPCs or looting knocked-out NPCs and corpses.\n• Added Turkish translation by tarikagl1.\n• Added Ukrainian translation by Kimi3077 (Currently only for Ranger, Sorcerer, Cleric, Fighter, and Paladin) .\n• Updated Russian translation by SNK777.\n• Updated French translation by moonreveur.",
-      "date_added": 1797821790,
+      "version": "1.0.0.24",
+      "filename": "xfed_aio_af330e86-7335-b20c-ce-kd2n.zip",
+      "changelog": "General:\n• Updated Chinese localization (courtesy of yangyanmeiiii) and Japanese localization (courtesy of hawchang)\n• The Randomizer should no longer drop duplicate items that have already spawned while the randomizer is active.\n• Hid the Randomizer status and passive from the Character Sheet.\n• Tunic of Life-Sharing &amp; Sword of the Sundering Strike: Fixed an issue where these two items had their drop locations swapped.\n• Helmet of the Berserker's Eye &amp; FED Ration Pack: Fixed an issue causing these items to drop in two different locations; they now only appear in their intended locations.\n\nVeil and Venom:\n•Helm of the First Strike now specifies that it only applies to melee weapon attacks.\n\nRage and Resilience:\n• Furred Gauntlets of the Pit Fighter allowed the player to deal additional unarmed damage regardless of whether they had Rage active; this has been fixed.\n• Corrected the damage displayed on Cloak of the Storm's Fury - it was showing 2d6 damage when it was actually 2d4.",
+      "date_added": 1792151881,
       "date_updated": 0,
-      "date_scanned": 1797821928,
-      "filesize": 74624535,
+      "date_scanned": 1792152021,
+      "filesize": 74466741,
       "platforms": [
         {
           "platform": "windows",
@@ -118858,15 +118858,15 @@
         },
         {
           "platform": "mac",
-          "status": 3
+          "status": 1
         },
         {
           "platform": "xboxseriesx",
-          "status": 3
+          "status": 1
         },
         {
           "platform": "ps5",
-          "status": 3
+          "status": 1
         }
       ]
     },
@@ -119026,6 +119026,10 @@
     ],
     "platforms": [
       {
+        "platform": "windows",
+        "modfile_live": 8333332
+      },
+      {
         "platform": "mac",
         "modfile_live": 8333332
       },
@@ -119036,10 +119040,6 @@
       {
         "platform": "ps5",
         "modfile_live": 8333332
-      },
-      {
-        "platform": "windows",
-        "modfile_live": 8642465
       }
     ]
   },
@@ -154622,7 +154622,7 @@
     "summary": "Winter Spirit bard, druid and cleric subclasses. Christmas Holiday themed",
     "description": "<p> </p>\n<blockquote>\n<h2><strong>🎄🎅</strong><strong> Winter Spirit Bard, Cleric &amp; Druid ⛄🎄</strong></h2>\n</blockquote>\n<p>Weave frost and song into a chilling performance, run with a pack of ice beasts, or bring the blessing of winter to your party. Winter Spirits learn cold-damage versions of evocation spells, many with special upcasts, and call on Winter Spirit Summons for help in combat.</p>\n<p>Unique weapons, healing items, weapon actions, wild shapes, summons &amp; more! With optional level 20 support, 20 passives to choose from, 35+ spells, and a 100% reason to play the game! (with this mod) ❄️</p>\n<h2><u><strong>Three subclasses</strong></u></h2>\n<p><u><strong>College of Winter Spirit Bard (level 3)</strong></u><br>Winter Spirit Bards don't just play music, they conduct the cold itself!</p>\n<p><u><strong>Winter Spirit Druid (level 2)</strong></u><br>All the same ice magic, plus a full set of icy wild shapes with their own spells.</p>\n<p><u><strong>Winter Spirit Domain Cleric (level 1)</strong></u><br>A frosty frontline caster who starts with ice magic and a summon right from level 1.</p>\n<p>Powerful spellcasters that support the team with ice surfaces &amp; protect them from the effects.<br>Lots of RP potential as a jolly, whimsical adventurer. I lean into Christmas/Holiday vibes, but I keep it mostly musical/cold themed for those who don't celebrate! :)</p>\n<h2><u><strong>What each class gets</strong></u></h2>\n<p><u><strong>Bard</strong></u><br>[passive] Pick a Winter's Harmony passive at levels 3, 6, 11, 14, 16, 17, 18<br>Snowball &amp; Winter's Wit use Bardic Inspiration</p>\n<p><u><strong>Druid</strong></u><br>[passive] Pick a Winter's Harmony passive at levels 3, 6, 10, 14, 16, 17, 18<br>[wild shapes] Ice Owlbear Cub (2), Ice Dog (3), Ice Dire Wolf (4), Ice Alioramus (5), Icy Owlbear (6), Snow Elemental (10)</p>\n<p><u><strong>Cleric</strong></u><br>[passive] Pick a Winter's Harmony passive at levels 3, 6, 10, 14, 16, 17, 18<br>Snowball &amp; Winter's Wit are free to use</p>\n<h2><u><strong>Shared progression to level 20</strong></u></h2>\n<p><u><strong>Starting level (Bard 3, Druid 2, Cleric 1)</strong></u><br>[cantrip] Snowball &amp; Winter's Wit (bonus actions)<br>[level 1 spell] Icy Missile, Conjure Cranberry Juice (new healing item &amp; water for throwing with Mage Hand)<br>[summon] Frosty Friends, pick one: Catsicle the Ice Cat, Frostbite the Ice Dog, Ice Owlbear Cub, Ice Owlbear, Ice Dire Wolf, Ice Alioramus, Ice Giant Eagle or Ice Hollyphant</p>\n<p><u><strong>Level 4</strong></u><br>[level 2 spell] Freezing Ray<br>[weapons] Rimesong Arsenal, pick one: Ice Blades, Mace, Hammer, Staff or the bow Guide My Slay <br>[aura] Winter's Balance: you &amp; nearby allies can't slip on ice</p>\n<p><u><strong>Level 5</strong></u><br>[level 3 spell] Iceball, Icebeam<br>[passive] Sculpt Spells</p>\n<p><u><strong>Level 6</strong></u><br>[passive] Extra Attack</p>\n<p><u><strong>Level 7</strong></u><br>[level 4 spell] Ice Storm, Sleet Storm<br>[level 2 smite] Aurora Smite (weapon damage + 2d8 cold, upcastable)<br>[summon] Ice Skeleton x3 (uncontrollable like Danse Macabre)</p>\n<p><u><strong>Level 8</strong></u><br>[level 2 spell] Aurora's Guided Arrow (trick shots, upcastable)</p>\n<p><u><strong>Level 9</strong></u><br>[level 3 spell] Snow Arrow<br>[level 5 spell] Cone of Cold</p>\n<p><u><strong>Level 11</strong></u><br>[level 6 spell] Chain Icebeam, Otiluke's Freezing Sphere</p>\n<p><u><strong>Level 12</strong></u><br>[level 6 spell] Wall of Ice<br>[summon] Snow Elemental<br>[wild shape] Ice Sabretooth, for all three classes!</p>\n<p><u><strong>Level 14</strong></u><br>[summon] Ice Skeleton x6</p>\n<p><u><strong>Level 15</strong></u><br>[summon] Ice Dog x3</p>\n<p><u><strong>Level 17</strong></u><br>[summon] Ice Owlbear x3</p>\n<p><u><strong>Level 20</strong></u><br>[summon] Snow Elemental x3</p>\n<p>Strong spellcaster that plays like an Ice Mage, with unique bardic weapons, attacks, smites and more. <br>Check out my YouTube channel for more :) </p>\n<h2><br><a href=\"https://www.youtube.com/@JasonDunna\" target=\"_blank\" rel=\"noopener noreferrer\">Jay Dunna</a><br><a href=\"https://www.youtube.com/watch?v=KnT5s0kq8do\" target=\"_blank\" rel=\"noopener noreferrer\">Video Breakdown</a></h2>\n<p> </p>\n<p>A HUGE thank you to <a href=\"https://mod.io/g/baldursgate3/u/ase243\" target=\"_blank\" rel=\"noopener noreferrer\">ASE243</a> for answering my 100s of questions and guiding this mod to completion. Thank you to Maggie113, <a href=\"https://mod.io/g/baldursgate3/u/dedewhale\" target=\"_blank\" rel=\"noopener noreferrer\">Dedewhale,</a> &amp; <a href=\"https://mod.io/g/baldursgate3/u/poppeii\" target=\"_blank\" rel=\"noopener noreferrer\">Poppeii</a> for bug testing! </p>\n<p>Outfits in thumbnails: <a href=\"https://mod.io/g/baldursgate3/m/merry-christmas#description\" target=\"_blank\" rel=\"noopener noreferrer\">Merry Christmas by PommelStrike </a> <a href=\"https://www.nexusmods.com/baldursgate3/mods/12122\" target=\"_blank\" rel=\"noopener noreferrer\">Celestial Threads by Arideyya on Nexus</a> <a href=\"https://mod.io/g/baldursgate3/m/tactical-dress#description\" target=\"_blank\" rel=\"noopener noreferrer\"> Femme Fatale Tactical Dress by Skirbie </a> <a href=\"https://mod.io/g/baldursgate3/m/scrappy-little-christmas-presents#discussion\" target=\"_blank\" rel=\"noopener noreferrer\">Scrappy Little Christmas Presents Sweater by Petrigrof99</a><br><a href=\"https://mod.io/g/baldursgate3/m/main-darker-act3-nightmode#description\" target=\"_blank\" rel=\"noopener noreferrer\"> Night Mode Mod by  -CH- </a> <a href=\"https://mod.io/g/baldursgate3/m/scrappy-little-christmas-presents#description\" target=\"_blank\" rel=\"noopener noreferrer\">Scrappy Little Christmas Presents by Petrigrof99</a></p>\n<p> </p>\n<h3><a href=\"https://www.youtube.com/@JasonDunna\" target=\"_blank\" rel=\"noopener noreferrer\">Let me know your thoughts on my YouTube Channel! :) </a></h3>\n<p> </p>\n<p> </p>",
     "date_added": 1765565491,
-    "date_updated": 1797719297,
+    "date_updated": 1797875620,
     "date_live": 1765570102,
     "visible": 1,
     "status": 1,
@@ -154636,15 +154636,15 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/3931/34758130/crop_100x100/fiverr_jay-dunna-v2-2.png"
     },
     "modfile": {
-      "id": 8635673,
+      "id": 8645360,
       "mod_id": 5570559,
-      "version": "1.0.0.17",
-      "filename": "collegeofwinter_06f1a66a-976b-4sfa.zip",
-      "changelog": "Winter Spirit 2.0! Adds Druid and Cleric subclasses, sharing spells. Druid has winter wildshapes. Further balanced spells, updated VFX, and much more. Happy Holidays!!",
-      "date_added": 1797719184,
+      "version": "1.0.0.20",
+      "filename": "collegeofwinter_06f1a66a-976b-5upr.zip",
+      "changelog": "Minor bug fixes, typos, and updated Catsicle's appearance! Happy Holidays!",
+      "date_added": 1797875526,
       "date_updated": 0,
-      "date_scanned": 1797719209,
-      "filesize": 10974919,
+      "date_scanned": 1797875554,
+      "filesize": 10975757,
       "platforms": [
         {
           "platform": "windows",
@@ -154753,7 +154753,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8635673
+        "modfile_live": 8645360
       }
     ]
   },
