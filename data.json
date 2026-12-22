@@ -26801,6 +26801,94 @@
     ]
   },
   {
+    "id": 4330206,
+    "game_id": 6715,
+    "name": "Mass Cure Wounds - 2024 Player's Handbook Version",
+    "name_id": "mass-cure-wounds-2024-players-handbook-version",
+    "summary": "Changes Mass Cure Wounds to 5d8 + Spellcasting Ability Modifier, increasing by 1d8 per spell level. This is to update it to match the version in the 2024 Edition of the Player's Handbook.",
+    "description": "<p>Updates Mass Cure Wounds to match the version in the 2024 edition of the Player's Handbook.</p>\n<p>The changes are:</p>\n<ul>\n<li>Change the dice roll from 3d8 to 5d8, increasing by 1d8 per spell level</li>\n<li>Change the Spell School from Evocation to Abjuration</li>\n</ul>\n<hr>\n<p>Part of a series of mods that I am working on updating the spells in Baldur's Gate 3 to match the ones in the 2024 edition of the Player's Handbook and eventually working on adding the spells that aren't present.</p>\n<p>I am doing these all individually so that people can pick and choose which they want to add but plan to make a version that includes all the spells when I have finished them. </p>",
+    "date_added": 1725981342,
+    "date_updated": 1797936052,
+    "date_live": 1725981525,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/mass-cure-wounds-2024-players-handbook-version",
+    "submitted_by": {
+      "id": 34764792,
+      "name_id": "travellerstrinketsuk",
+      "username": "TravellersTrinketsUK",
+      "profile_url": "https://mod.io/u/travellerstrinketsuk",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/5cb6/34764792/crop_100x100/travellerstrinkets.png"
+    },
+    "modfile": {
+      "id": 5557230,
+      "mod_id": 4330206,
+      "version": "1.0.0.1",
+      "filename": "2024_masscurewounds_ba8c91ee-8-6cva.zip",
+      "changelog": null,
+      "date_added": 1725981348,
+      "date_updated": 0,
+      "date_scanned": 1725981352,
+      "filesize": 379931,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/b501/4330206/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/b501/4330206/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/b501/4330206/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/b501/4330206/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Spells",
+        "name_localized": "Spells",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 5557230
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 5557230
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 5557230
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 5557230
+      }
+    ]
+  },
+  {
     "id": 4330242,
     "game_id": 6715,
     "name": "Misty Step Ritual",
@@ -95125,6 +95213,109 @@
     ]
   },
   {
+    "id": 4685626,
+    "game_id": 6715,
+    "name": "Party Cleanse",
+    "name_id": "party-cleanse",
+    "summary": "Clean your party from blood, sweat and dirt with a single cantrip !",
+    "description": "",
+    "date_added": 1738002570,
+    "date_updated": 1797936008,
+    "date_live": 1738003757,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/party-cleanse",
+    "submitted_by": {
+      "id": 40123288,
+      "name_id": "kurement0",
+      "username": "Kurement0",
+      "profile_url": "https://mod.io/u/kurement0",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/ba41/40123288/crop_100x100/58b152968648305332ccfc7d23936b6.jpg"
+    },
+    "modfile": {
+      "id": 6034130,
+      "mod_id": 4685626,
+      "version": "1.0.0.9",
+      "filename": "party_cleanse_cdf7f07e-3ddd-90-5usm.zip",
+      "changelog": null,
+      "date_added": 1738085177,
+      "date_updated": 0,
+      "date_scanned": 1738085536,
+      "filesize": 247075,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/dff3/4685626/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/dff3/4685626/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/dff3/4685626/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/dff3/4685626/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Quality of Life",
+        "name_localized": "Quality of Life",
+        "date_added": 0
+      },
+      {
+        "name": "Spells",
+        "name_localized": "Spells",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "English",
+        "name_localized": "English",
+        "date_added": 0
+      },
+      {
+        "name": "French",
+        "name_localized": "French",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 6034130
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 6034130
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 6034130
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 6034130
+      }
+    ]
+  },
+  {
     "id": 4687037,
     "game_id": 6715,
     "name": "Frost Domain - Cleric Subclass",
@@ -107480,6 +107671,109 @@
       {
         "platform": "ps5",
         "modfile_live": 7448509
+      }
+    ]
+  },
+  {
+    "id": 4847903,
+    "game_id": 6715,
+    "name": "Granny Crowns Immersive",
+    "name_id": "granny-crowns-immersive",
+    "summary": "Granny left crowns scattered about for you and your companions to help you along your journey. This mod adds 16 crowns to the game., tailor made for yoruself, your companions and hirelings.",
+    "description": "<p>Granny's set of crowns is scattered about for yourself, your companions,<br>and hirelings. Enjoy and know that you are loved. </p>\n<p>Reforged, tailor made crowns.</p>\n<p>(Side note, previous saves should be fine.<br>The previous crowns are still in the mod. <br>However, they are not accessible with the new treasure table.)</p>\n<p>Other update notes, this is not a mid-game update. <br>Technically, you could update, but chances are, you will<br>have missed out on most of the loot. If this is the case for <br>you, there is the non-immerive version that sends all the loot<br>to your camp chest. </p>\n<p>OK, back to \"Tailor Made Crowns\". </p>\n<p>Each crown has been made for a specific head. <br>If the crown is placed on the wrong head,<br>you won't get cursed, but you won't reap the gifts<br>of the crown either. </p>\n<p>If placed on the right head, you will gain the gifts of the crown. </p>\n<p>Granny Crowns can be fused together with Granny Armour Pack headgear.<br>To do this, you will need The Helm of the Forge. </p>\n<p><img src=\"https://image.modcdn.io/members/fbc9/42535331/profilegcrowns/helmoftheforge_wearing.png\" alt=\"\" width=\"500\" height=\"500\"></p>\n<p>Find the Helm of the Forge in the Granny Armour Pack. </p>\n<p><img src=\"https://image.modcdn.io/members/fbc9/42535331/profilegcrowns/helm_location.png\" alt=\"\" width=\"500\" height=\"500\"></p>\n<p>Use the helm to summon the Mysterious Furnance. </p>\n<p><img src=\"https://image.modcdn.io/members/fbc9/42535331/profilegcrowns/helmspell.png\" alt=\"\" width=\"500\" height=\"500\"></p>\n<p>Crafting guides available in the guidebook. </p>\n<p> </p>\n<p>Enjoy!</p>\n<p>Granny, xoxoxoxoxo</p>\n<p> </p>\n<p>Special Note for the Original Crowns</p>\n<p>For the original crowns:</p>\n<p><strong>Option 1:</strong></p>\n<p>(1) Update to latest Granny Crowns, <br>(2) latest version of Granny Armour Pack, <br>(3) Get the Helm of the Forge, <br>(4) Summon the Mysterious Furnace</p>\n<p>(5) Crafting Recipe for Original Crowns: <br>(a) Mask of Transference (b) Granny's Blacksmith Tongs (c) Ring of Infinite Wishes ........</p>\n<p>(6) Crafting Recipe for Original Plus Crowns: <br>(a) Mask of Transference (b) Granny's Blacksmith Tongs (c) Night Orchid.</p>\n<p>Ring of Infinite Wishes is sold by a Thiefling name Mattis in the Grove.</p>\n<p>The Mask of Transference requires Granny Armour Pack, sold at these locations <br>Act 1: Dammon (Emerald Grove) and Kith (Grymforge). <br>Act 2: Lann Tarv (Moonrise Towers). <br>Act 3: Glynda Oltower (Wyrm's Crossing) and Gloomy Fentonson (Stormshore Armoury).</p>\n<p><strong>Option 2:</strong></p>\n<p>Add Granny Crowns Original Set to your mod collection. </p>\n<p>Enjoy!</p>",
+    "date_added": 1743869552,
+    "date_updated": 1797936594,
+    "date_live": 1743884883,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/granny-crowns-immersive",
+    "submitted_by": {
+      "id": 42535331,
+      "name_id": "sem67",
+      "username": "_SEM",
+      "profile_url": "https://mod.io/u/sem67",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/fbc9/42535331/crop_100x100/pixlr-image-generator-685c4d5eb.png"
+    },
+    "modfile": {
+      "id": 7398834,
+      "mod_id": 4847903,
+      "version": "1.0.0.135",
+      "filename": "grannycrownsimmersive_b8863f87-3pbm.zip",
+      "changelog": "Shadowhearts fused crowns can now be crafted to combine with Nightsong's Helmet and Shar's Crown (gear from Granny Armour Pack).",
+      "date_added": 1771139343,
+      "date_updated": 0,
+      "date_scanned": 1771139360,
+      "filesize": 5110761,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "grannycrowns_cover_2026.1.png",
+      "original": "https://image.modcdn.io/mods/0a0d/4847903/grannycrowns_cover_2026.1.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/0a0d/4847903/crop_320x180/grannycrowns_cover_2026.1.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/0a0d/4847903/crop_640x360/grannycrowns_cover_2026.1.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/0a0d/4847903/crop_1280x720/grannycrowns_cover_2026.1.png"
+    },
+    "tags": [
+      {
+        "name": "Equipment",
+        "name_localized": "Equipment",
+        "date_added": 0
+      },
+      {
+        "name": "Patch 8 Tested",
+        "name_localized": "Patch 8 Tested",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Armor",
+        "name_localized": "Armor",
+        "date_added": 0
+      },
+      {
+        "name": "English",
+        "name_localized": "English",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 7398834
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 7398834
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 7398834
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 7398834
       }
     ]
   },
@@ -137247,6 +137541,139 @@
     ]
   },
   {
+    "id": 5093421,
+    "game_id": 6715,
+    "name": "Exsanguinist - Blood Mage / Death Knight",
+    "name_id": "class-exsanguinist",
+    "summary": "Pain is power. Blood is currency. Are you ready to pay the price? Introducing the Exsanguinist, a custom class that transforms suffering into strength. Sacrifice your health to fuel devastating spells and put fear in the hearts of your enemies!",
+    "description": "<p>Trailer Link: <a href=\"https://www.youtube.com/watch?v=Fo2eUj7h4fo\">https://www.youtube.com/watch?v=Fo2eUj7h4fo</a><br>created by J.D.Scholte</p>\n<p>The Exsanguinist is a class heavily inspired by the flagellant from <strong>Darkest Dungeon!<br></strong>Pain is power. Blood is currency. Are you ready to pay the price? Introducing the Exsanguinist, a custom class that transforms suffering into strength. Sacrifice your health to fuel devastating spells and put fear in the hearts of your enemies!<br><br><br>The mod introduces a new class featuring two distinct subclasses. The core class revolves around self-sacrifice in exchange for power, with each subclass offering a unique playstyle:<br>the Death Knight, a fearsome melee combatant who delivers devastating weapon attacks, and the Blood Mage, who manipulates enemies by controlling the blood within their bodies.<br><br>If you end up enjoing the class let me know by endorsing and commenting on the mod!<br><br><span class=\"yt-core-attributed-string--link-inherit-color\">Many thanks to jose22101998 and Dawnstar99 for letting me incorporate some of the VFX created for the Blood Alchemy Mod! <br>Blood Alchemy: </span><a href=\"https://www.nexusmods.com/baldursgate3/mods/18544\">https://www.nexusmods.com/baldursgate3/mods/18544</a> </p>\n<p><span style=\"font-size:xx-large;\"><strong><iframe src=\"https://www.youtube.com/embed/Fo2eUj7h4fo\" width=\"560\" height=\"314\"></iframe></strong></span></p>\n<p><span style=\"font-size:xx-large;\"><strong>Class Breakdown</strong></span><br><br><span style=\"font-size:large;\"><strong><span style=\"color:#ff0000;\">Spells: </span></strong>This class unlocks new spells at level 1, 3 ,5 ,7 ,9, 11. <br><br></span><br><span style=\"font-size:x-large;\"><strong>Level 1 </strong></span><br><br><span style=\"font-size:medium;\"><em><strong><span style=\"color:#ff0000;\">Health Based Spellcasting:</span></strong> </em>Instead of using regular spell slots the Exsanguinist casts spells by sacrificing their own Health. This means they can cast spells without restriction as long as they have the health to cast it.<br><br><em><strong><span style=\"color:#ff0000;\">Flayed Resilience:</span></strong></em><em> </em>Your body is used to pain. While not wearing armour, your <em>Armour Class </em>is equal to 8+ your <em>constitution</em> and <em>dexterity</em> modifier. Wearing a shield impedes this bonus and blocks spellcasting.<br><br><em><strong><span style=\"color:#ff0000;\">Max Blood Stacks Increased to 1:</span></strong> </em>The max amount of \"Magical Bleeding\" stacks you can apply on enemies is increased to 1.  <br></span><br><br><br><br><br><span style=\"font-size:x-large;\"><strong>Level 2 <br><br></strong></span><span style=\"font-size:medium;\"><em><strong><span style=\"color:#ff0000;\">Blood Healing:</span></strong> </em>The Exsanguinst will heal every time a creature takes damage from \"magical bleeding\" in their line of sight. For every stack on a target heal 2hp.<br><br><em><strong><span style=\"color:#ff0000;\">Blood Points:</span></strong></em><em> </em>Blood points empower and fuel the exsanguinist, granting them more strength during combat. Whenever an enemy takes damage from \"<em>magical bleeding</em>\" the exsanguinist harvests one blood point for every stack of \"<em>Magical bleeding</em>\" on the target.<br></span><br><br><span style=\"font-size:large;\"><strong>2 passives from the list below:<br></strong></span><br><br></p>\n<ul>\n<li><span style=\"font-size:small;\"><strong><span style=\"color:#ff0000;\">Rush of the Red Veil:</span> </strong>Grants a 1m bonus to your movement speed for every 3 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><span style=\"color:#ff0000;\"><strong><em>Crimson hide:</em></strong> </span>Reduce Slashing, Bludgeoning and Piercing damage taken by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><strong><span style=\"color:#ff0000;\">Sanguine Adaption:</span></strong> Reduce Elemental, Psychic, Necrotic and Radiant damage taken by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Hemorrhagic Precision:</span></strong></em> When making an attack with a weapon, add +1 to the weapon Attack Roll and deal an additional 1</span> force damage for every 7 blood points you have.</li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><strong><em><span style=\"color:#ff0000;\">Bloodletting Focus</span>:</em></strong> Increases your Spell Save DC and Spell Attack Roll by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><strong><em><span style=\"color:#ff0000;\">Thickened Blood:</span></em></strong> Grants a +1 bonus to your Concentration and Constitution Saving Throws for every 7 blood points you have.</span></li>\n</ul>\n<p><br><br><br><br><br><span style=\"font-size:x-large;\"><strong>Level 3 <br><br></strong></span><span style=\"font-size:medium;\"><strong><em><span style=\"color:#ff0000;\">Max Blood Stacks Increased to 2:</span></em></strong><em> </em>The max amount of \"Magical Bleeding\" stacks you can apply on enemies is increased to 2.  </span><br><br><br><strong><span style=\"font-size:x-large;\">Level 3 - Blood Mage (Subclass)</span><br></strong><br><span style=\"font-size:medium;\"><em><span style=\"color:#ff0000;\"><strong>Blood Infused Magic:</strong> </span></em>All exsanguinist spells will from now on trigger an additional Constitution saving throw which when failed will apply \"magical bleeding\".</span><br><br><br><strong><span style=\"font-size:medium;\">SubClass Actions:</span></strong><br><br></p>\n<ul>\n<li><span style=\"font-size:small;\"><em><span style=\"color:#ff0000;\"><strong>Thread of Binding:</strong> </span></em>Inflict \"Threaded\" on a target with \"magical bleeding\".</span></li>\n</ul>\n<p><br><strong><span style=\"font-size:medium;\">Threads Unlocked:</span></strong><br><br></p>\n<ul>\n<li><span style=\"font-size:small;\"><strong><span style=\"color:#ff0000;\">Tug the Thread:</span> </strong>Take 2 force damage. You twist and tug on the invisible thread pulling the closest \"Threaded\" enemy towards the target location.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><span style=\"color:#ff0000;\"><strong>Forced Bow:</strong> </span></em>Take 3 force damage. You command the target \"Threaded\" enemy to kneel. The body obeys, forcing your opponent prone.</span></li>\n</ul>\n<p><br><br><span style=\"font-size:x-large;\"><strong>Level 3 - Death Knight (Subclass)<br></strong></span><br><span style=\"font-size:medium;\"><em><span style=\"color:#ff0000;\"><strong>Ritualized Weapon:</strong> </span></em>All your weapon and unarmed attacks now trigger all instances of \"magical bleeding\" on the target and apply 2 instances of \"magical bleeding\" on a hit.<br><br><em><span style=\"color:#ff0000;\"><strong>Armour Proficiency:</strong> </span>Light, Medium and Heavy armour proficiency.</em><br><br><em><strong><span style=\"color:#ff0000;\">Martial Weapon Proficiency</span></strong></em></span><span style=\"color:#ff0000;\"><br><br></span><span style=\"font-size:medium;\"><strong><em><span style=\"color:#ff0000;\">Channel Divinity Charge</span></em></strong><br></span><br><br><span style=\"font-size:medium;\"><strong>SubClass Actions:</strong></span><br><br></p>\n<ul>\n<li><span style=\"font-size:small;\"><em><span style=\"color:#ff0000;\"><strong>Death's Touch</strong>:</span> </em>Take 5 force damage (half on a miss). Deal an additional 1-8 necrotic damage. (Functions like a Paladin Smite)</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><span style=\"color:#ff0000;\"><strong>Turn the Living</strong>:</span> </em>Perform a ritual to damage, \"Turn\" all living creatures that you can see for 1 turn and apply \"magical bleeding\". Deals an additional 1-8 necrotic damage for every 2 levels in this class. </span></li>\n</ul>\n<p><span style=\"font-size:small;\"><br><br><br><br><br></span><span style=\"font-size:x-large;\"><strong>Level 5 - Death Knight (Subclass)<br></strong></span><br><span style=\"font-size:medium;\"><em><strong><span style=\"color:#ff0000;\">Extra Attack:</span></strong> </em>Can make an additional free attack after making an unarmed or weapon attack. If you gain the Extra Attack feature from more than one class, they don't add together.</span><br><br><br><br><br><br><span style=\"font-size:x-large;\"><strong>Level 6<br></strong><br></span><span style=\"font-size:medium;\"><em><strong><span style=\"color:#ff0000;\">Max Blood Stacks Increased to 3:</span></strong></em><em> </em>The max amount of \"Magical Bleeding\" stacks you can apply on enemies is increased to 3.  </span><br><br><br><span style=\"font-size:x-large;\"><strong>Level 6 - Blood Mage (Subclass)</strong></span><br><br><span style=\"color:#ff0000;\"><span style=\"font-size:medium;\"><em><strong>Additional Thread of Binding Charge</strong></em></span></span><br><br><br><span style=\"font-size:medium;\"><strong>Threads Unlocked:</strong></span><br><br></p>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Joint Dislocation:</span></strong></em> Take 4 force damage. You physically dislocate the joints of a \"Threaded\" enemy, causing disadvantage on Attacks for their whole next turn.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Crimson Gag:</span></strong> </em>Take 5 force damage. Target must have at least 2 stacks of \"magical bleeding\". You force the throat of a \"Threaded\" enemy shut. The victim is \"Severed\" for 1 turn. (Severed: can't speak or cast spells).</span></li>\n</ul>\n<p><span style=\"font-size:small;\"><br><br><span style=\"font-size:x-large;\"><strong>Level 6 - Death Knight (Subclass)</strong><br></span><br><span style=\"font-size:medium;\"><em><strong><span style=\"color:#ff0000;\">Aura Of Death:</span></strong> </em>Your closeness to death radiates a constant chilling aura. Enemies that start their turn in this radius have to make a wisdom saving throw or become \"Unnerved\" (Disadvantage on Attack Rolls). <br></span></span><span style=\"font-size:medium;\">As a reaction, enemies that die within this aura can be raised as loyal skeletons under your command for 1 turn.</span><br><br><br><br><br><br><strong><span style=\"font-size:x-large;\">Level 7</span></strong><br><br><strong><span style=\"font-size:large;\">Class action: <br></span></strong><br><em><strong><span style=\"color:#ff0000;\">Blood Infusion:</span></strong></em><em> </em><span style=\"font-size:small;\">Target other ally inflicts 1 stack of \"magical bleeding\" with all their unarmed and weapon attacks. Target also gains a bonus to their Attacks equal to the casters constution modifier when standing in blood. (Once per Long Rest).</span><br><br><br><br><br><br><span style=\"font-size:x-large;\"><strong>Level 8</strong> <br></span><br><br><span style=\"font-size:large;\"><strong>1 passive from the list below:</strong></span><br><br></p>\n<ul>\n<li><span style=\"font-size:small;\"><strong><span style=\"color:#ff0000;\">Rush of the Red Veil:</span> </strong>Grants a 1m bonus to your movement speed for every 3 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><strong><em><span style=\"color:#ff0000;\">Crimson hide:</span></em> </strong>Reduce Slashing, Bludgeoning and Piercing damage taken by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><strong><span style=\"color:#ff0000;\">Sanguine Adaption:</span></strong> Reduce Elemental, Psychic, Necrotic and Radiant damage taken by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Hemorrhagic Precision:</span></strong></em> When making an attack with a weapon, add +1 to the weapon Attack Roll and deal an additional 1 force damage for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Bloodletting Focus:</span></strong></em> Increases your Spell Save DC and Spell Attack Roll by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><span style=\"color:#ff0000;\"><em><strong>Thickened Blood:</strong></em> </span>Grants a +1 bonus to your Concentration and Constitution Saving Throws for every 7 blood points you have.</span></li>\n</ul>\n<p><span style=\"font-size:small;\"><br><br><br><br><br></span><span style=\"font-size:x-large;\"><strong>Level 9</strong></span><br><br><span style=\"color:#ff0000;\"><em><strong>Max Blood Stacks Increased to 4:</strong></em><em> </em></span><span style=\"font-size:medium;\">The max amount of \"Magical Bleeding\" stacks you can apply on enemies is increased to 4.  </span><br><br><br><br><br><br><span style=\"font-size:small;\"><span style=\"font-size:x-large;\"><strong>Level 10 - Blood Mage (Subclass)</strong><br></span><br></span><span style=\"font-size:medium;\"><strong>Threads Unlocked:</strong></span><br><br></p>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Vital Lock:</span></strong></em> Take 10 force damage. Target must have at least 3 stacks of \"magical bleeding\". You manipulate the flow of blood of a \"Threaded\" enemy. Stunning them for 1 turn. The enemy loses 1 stack of \"magical bleeding\". </span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Vital Paralysis:</span></strong> </em>Take 10 force damage. Target must have at least 3 stacks of \"magical bleeding\". You manipulate the flow of blood of a \"Threaded\" enemy, Paralysing them for 1 turn. The enemy loses 2 stack of \"magical bleeding\".</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><strong><span style=\"color:#ff0000;\">Puppet of Servitude:</span> </strong>Take 12 force damage. Target must have at least 4 stacks of \"magical bleeding\". Take control of the targets body forcing them to attack their allies for 1 turn. The enemy loses 3 stacks of \"magical bleeding\".</span></li>\n</ul>\n<p><br><br><span style=\"font-size:small;\"><span style=\"font-size:x-large;\"><strong>Level 10 - Death Knight (Subclass)</strong><br></span><br><span style=\"font-size:medium;\"><em><strong><span style=\"color:#ff0000;\">Enhanced Ritualized Weapon:</span> </strong>All your weapon and unarmed attacks now trigger all instances of \"magical bleeding\" on the target and apply 3 instances of \"magical bleeding\" on a hit.<br><br></em></span></span><strong><span style=\"color:#ff0000;\">Reflection Of Agony: </span></strong><span style=\"font-size:medium;\">Your agony resonates through spilled blood. Each wound inficted upon you within the death aura that dealt more than 10 damage, triggers all instances of magical bleeding on the enemy that damaged you in sympathetic torment.</span><br><strong><br><br><br><br><br><span style=\"font-size:x-large;\">Level 11</span><br><span style=\"font-size:medium;\"><br></span></strong><span style=\"font-size:medium;\"><strong><em><span style=\"color:#ff0000;\">Blood Healing Aura:</span></em><em> </em></strong>All allies within 20m of you will heal every time a creature takes damage from \"magical bleeding\" in their line of sight. For every stack on a target, heal 1 hit point. <br><br><br><br><br><br><span style=\"font-size:x-large;\"><strong>Level 12</strong></span><br><br><span style=\"color:#ff0000;\"><em><strong>Max Blood Stacks Increased to 5:</strong></em><em> </em></span>The max amount of \"Magical Bleeding\" stacks you can apply on enemies is increased to 5.  <br><br><br></span><span style=\"font-size:large;\"><strong>1 passive from the list below:</strong></span><br><br></p>\n<ul>\n<li><span style=\"font-size:small;\"><strong><span style=\"color:#ff0000;\">Rush of the Red Veil:</span></strong> Grants a 1m bonus to your movement speed for every 3 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Crimson hide</span></strong>:</em> Reduce Slashing, Bludgeoning and Piercing damage taken by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><strong><span style=\"color:#ff0000;\">Sanguine Adaption:</span></strong> Reduce Elemental, Psychic, Necrotic and Radiant damage taken by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Hemorrhagic Precision:</span></strong></em> When making an attack with a weapon, add +1 to the weapon Attack Roll and deal an additional 1 force damage for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Bloodletting Focus:</span></strong></em> Increases your Spell Save DC and Spell Attack Roll by 1 for every 7 blood points you have.</span></li>\n</ul>\n<ul>\n<li><span style=\"font-size:small;\"><em><strong><span style=\"color:#ff0000;\">Thickened Blood:</span></strong></em> Grants a +1 bonus to your Concentration and Constitution Saving Throws for every 7 blood points you have.</span></li>\n</ul>",
+    "date_added": 1752538392,
+    "date_updated": 1797936570,
+    "date_live": 1767371743,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/class-exsanguinist",
+    "submitted_by": {
+      "id": 47300212,
+      "name_id": "modiousertx2g",
+      "username": "JDScholte",
+      "profile_url": "https://mod.io/u/modiousertx2g",
+      "profile_img_100x100_url": "https://assets.modcdn.io/images/placeholder/avatar_100x100.png"
+    },
+    "modfile": {
+      "id": 8593313,
+      "mod_id": 5093421,
+      "version": "1.0.0.67",
+      "filename": "class_exsanguinist_05d547af-e3-aex9.zip",
+      "changelog": "- Mod should now be compatible with the LV20 mod, though no new features apart from ASI increases will be provided above LV12.",
+      "date_added": 1796911641,
+      "date_updated": 0,
+      "date_scanned": 1796911669,
+      "filesize": 12416307,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 0
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 0
+        },
+        {
+          "platform": "ps5",
+          "status": 0
+        }
+      ]
+    },
+    "logo": {
+      "filename": "exsanguinistclassbanner.png",
+      "original": "https://image.modcdn.io/mods/038c/5093421/exsanguinistclassbanner.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/038c/5093421/crop_320x180/exsanguinistclassbanner.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/038c/5093421/crop_640x360/exsanguinistclassbanner.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/038c/5093421/crop_1280x720/exsanguinistclassbanner.png"
+    },
+    "tags": [
+      {
+        "name": "Classes",
+        "name_localized": "Classes",
+        "date_added": 0
+      },
+      {
+        "name": "Spells",
+        "name_localized": "Spells",
+        "date_added": 0
+      },
+      {
+        "name": "Subclasses",
+        "name_localized": "Subclasses",
+        "date_added": 0
+      },
+      {
+        "name": "Visual Effects",
+        "name_localized": "Visual Effects",
+        "date_added": 0
+      },
+      {
+        "name": "For Fun",
+        "name_localized": "For Fun",
+        "date_added": 0
+      },
+      {
+        "name": "Patch 8 Tested",
+        "name_localized": "Patch 8 Tested",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Other Classes",
+        "name_localized": "Other Classes",
+        "date_added": 0
+      },
+      {
+        "name": "English",
+        "name_localized": "English",
+        "date_added": 0
+      },
+      {
+        "name": "Summons",
+        "name_localized": "Summons",
+        "date_added": 0
+      },
+      {
+        "name": "Other characters / NPCs",
+        "name_localized": "Other characters / NPCs",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "mac",
+        "modfile_live": 8451865
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 8451865
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 8451865
+      },
+      {
+        "platform": "windows",
+        "modfile_live": 8593313
+      }
+    ]
+  },
+  {
     "id": 5094679,
     "game_id": 6715,
     "name": "ASE Automaton (Warforged / Steel Watcher)",
@@ -152329,6 +152756,109 @@
     ]
   },
   {
+    "id": 5486238,
+    "game_id": 6715,
+    "name": "Oath of Beauty - A Paladin Subclass",
+    "name_id": "oath-of-beauty",
+    "summary": "Grace. Perfection. These are your guiding tenets as you brave Faerun, a beacon that both inspires and intimidates. After all, if one is going to take on tyrants and mind flayers, one may as well look good doing it. Based on homebrew by LaserLlama.",
+    "description": "<p>If there are gods of beauty, I think it's only fair there should be Paladins of beauty too, no?</p>\n<p>Stride into battle with this more image-conscious Paladin, based on homebrew <a href=\"https://www.gmbinder.com/share/-M0nB-sB2ALlUbVzm9nY\">by LaserLlama</a>. In addition to a Paladin's usual inspiring might, Oath of Beauty Paladins can use their charms and good reputation to excel in most social encounters. On the battlefield, their Channel Oath Charges allow them to charm foes and avoid scarring, whilst their other features give them both access to and ways to excel with various Enchantment and Illusion spells.</p>\n<p>If you like any of my mods and want to show some extra support, I've set up a tip jar here:</p>\n<p><a href=\"https://ko-fi.com/TheWailingBard\"><img src=\"https://i.ibb.co/x7g0DNb/coffee.png\" alt=\"https://ko-fi.com/TheWailingBard\" width=\"183\" height=\"46\"></a></p>\n<p> </p>\n<h3>Tenets of Beauty</h3>\n<p>For technical reasons I just left this one with the Oath of Devotion tag. I experimented with making my own Oathbreaking flags and tags, to some success, but you tend to get awkward conversations where the Oathbreaker Knight just stops talking mid-scene. So for now, as far as Oathbreaking moments are concerned, you're identical to a Devotion Paladin.</p>\n<p>Still, for the RP-conscious amongst you, remember and heed these words:</p>\n<blockquote>\n<p><strong>Grace</strong>. Act with quiet dignity in public, in combat, and in leisurely pursuits.</p>\n<p><strong>Perfection</strong>. Always strive to improve yourself, both in combat skill and in social standing.</p>\n<p><strong>Reputation</strong>. Never besmirch or debase yourself to others. Your reputation is everything.</p>\n</blockquote>\n<p> </p>\n<h3>Features by level</h3>\n<p>Oath of Beauty paladins always have the following extra spells prepared:</p>\n<ul>\n<li><strong>Level 3</strong>: Charm Person, Disguise Self</li>\n<li><strong>Level 5</strong>: Calm Emotions, Enthrall</li>\n<li><strong>Level 9</strong>: Fear, Hypnotic Pattern</li>\n<li><strong>Level 13</strong>: Charm monster*, Confusion</li>\n<li><strong>Level 17</strong>: Dominate Person, Seeming</li>\n</ul>\n<p>Charm Monster isn't in the base game, but you'll get it if you have Mystra's Spells or 5e Spells installed. They're not hard requirements, though; without either, you'll just get Confusion at that level.</p>\n<ul>\n<li><strong>Level 1</strong>: While in combat, you can use your Channel Oath Charge to Charm enemies within 2m of you, should they fail a Wisdom save.</li>\n</ul>\n<ul>\n<li><strong>Level 3</strong>:\n<ul>\n<li>You can use your Channel Oath Charge to give yourself a minimum roll of 10 on Persuasion and Deception checks. This effect fades after Short Resting or Long Resting.</li>\n<li>When a creature you can see within 9m attacks you, you can use your reaction and a Channel Oath Charge to force it to make a Wisdom save. On failure, its attack misses, and it is charmed by you until either the end of your next turn or you attack the creature. (Allies should still be able to attack it without disrupting this Charm.)</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li><strong>Level 7</strong>: You can activate an Aura of Elegance, extending up to 3m around you. You have advantage on Deception and Persuasion checks against creatures within your aura, if neither you or they are in combat. Creatures within your aura also have disadvantage on saves against any Enchantment or Illusion spells you cast.</li>\n</ul>\n<ul>\n<li><strong>Level 15</strong>: When you're attacked by a creature, you can subtract your Charisma modifier (minimum of 1) from the attack roll. You can do so a number of times equal to your Charisma modifier (minimum of once), regaining these uses after a Long Rest.</li>\n</ul>\n<ul>\n<li><strong>Level 18</strong>: Your Aura of Elegance extends to 9m.</li>\n</ul>\n<ul>\n<li><strong>Level 20</strong>: You can use your bonus action to enter a state of divine beauty for 10 turns. During this time you are immune to being Charmed, add your Charisma modifier to your weapons' damage, and can use your bonus action to cast Charm Person without a spell slot. You can activate this once for free each Long Rest; after that, it costs a 5th-level spell slot.</li>\n</ul>\n<p> </p>\n<h3><strong>Credits</strong></h3>\n<p>The Oath of Beauty is based on homebrew by LaserLlama, which can be found, along with his other Paladins, <a href=\"https://www.gmbinder.com/share/-M0nB-sB2ALlUbVzm9nY\">here</a>. A while back I sent LaserLlama a DM on Discord about porting over his free stuff, and got the reponse that it was alright so long as I provided credit and a link. You can see more of LL's content on his <a href=\"https://www.reddit.com/user/LaserLlama/submitted/\">Reddit</a>, <a href=\"https://gmbinder.com/profile/laserllama\">GM Binder</a> or <a href=\"https://www.patreon.com/c/laserllama/home\">Patreon</a>.</p>\n<p>Subclass icon is just a mash-up of a Paladin's shield and a rose from the in-game College of Glamour icon. Once again, my thanks go to <a href=\"https://www.nexusmods.com/baldursgate3/mods/13590\">Class Icon Templates</a>, <a href=\"https://www.nexusmods.com/baldursgate3/mods/6528\">Blank Class Icon Template</a>, and <a href=\"https://www.nexusmods.com/baldursgate3/mods/3125\">Bg3 Icon Pack</a>, all of which were used somewhere or other in mashing up the few new icons this one has.</p>",
+    "date_added": 1763863500,
+    "date_updated": 1797936432,
+    "date_live": 1763865730,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/oath-of-beauty",
+    "submitted_by": {
+      "id": 34885127,
+      "name_id": "wailingbard",
+      "username": "TheWailingBard",
+      "profile_url": "https://mod.io/u/wailingbard",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/04bc/34885127/crop_100x100/20thanniversaryhat.png"
+    },
+    "modfile": {
+      "id": 8206524,
+      "mod_id": 5486238,
+      "version": "1.0.0.3",
+      "filename": "laserllamaoathofbeauty_3673342-ddop.zip",
+      "changelog": "Aura of Elegance now has the 'IgnoreItems' flag.",
+      "date_added": 1789241187,
+      "date_updated": 0,
+      "date_scanned": 1789241197,
+      "filesize": 2388737,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/64a7/5486238/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/64a7/5486238/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/64a7/5486238/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/64a7/5486238/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Subclasses",
+        "name_localized": "Subclasses",
+        "date_added": 0
+      },
+      {
+        "name": "Patch 8 Tested",
+        "name_localized": "Patch 8 Tested",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Paladin",
+        "name_localized": "Paladin",
+        "date_added": 0
+      },
+      {
+        "name": "English",
+        "name_localized": "English",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 8206524
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 8206524
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 8206524
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 8206524
+      }
+    ]
+  },
+  {
     "id": 5490267,
     "game_id": 6715,
     "name": "Rolan's Spells",
@@ -167149,6 +167679,104 @@
     ]
   },
   {
+    "id": 5978768,
+    "game_id": 6715,
+    "name": "Dark Flower - New hair for DJ Shadowheart",
+    "name_id": "sgt-dark-flower-new-hair-for-dj-shadowheart",
+    "summary": "Another hairstyle for Dark Justiciar Shadowheart in Act 3",
+    "description": "<p>🖤 This hairstyle is for Shart's Sharran path in Act 3</p>\n<p>🖤 Sharran armour from pics - <a href=\"https://www.nexusmods.com/baldursgate3/mods/3483\" rel=\"nofollow\">Extra gear</a>  </p>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-moon-flower-new-hair-for-selunite-shadowheart\">Selunite hairstyle for Act 3</a></h3>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-gloomy-flower-new-hair-for-shadowheart\">Hairstyle for Acts 1 and 2</a></h3>\n<p><span style=\"text-decoration:underline;\">Install only one hairstyle for Act 3</span></p>",
+    "date_added": 1776074619,
+    "date_updated": 1797936630,
+    "date_live": 1776075273,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/sgt-dark-flower-new-hair-for-dj-shadowheart",
+    "submitted_by": {
+      "id": 55809654,
+      "name_id": "sweetgenerousthingsmods",
+      "username": "SweetGenerousThingsMods",
+      "profile_url": "https://mod.io/u/sweetgenerousthingsmods",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/a5cb/55809654/crop_100x100/baldursgate3screenshot20261103-.png"
+    },
+    "modfile": {
+      "id": 7630006,
+      "mod_id": 5978768,
+      "version": "1.0.0.1",
+      "filename": "darkflower_95086887-e565-4b54-6p0z.zip",
+      "changelog": null,
+      "date_added": 1776074634,
+      "date_updated": 0,
+      "date_scanned": 1776074894,
+      "filesize": 5589895,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "cover.png",
+      "original": "https://image.modcdn.io/mods/b324/5978768/cover.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/b324/5978768/crop_320x180/cover.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/b324/5978768/crop_640x360/cover.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/b324/5978768/crop_1280x720/cover.png"
+    },
+    "tags": [
+      {
+        "name": "Characters",
+        "name_localized": "Characters",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Hairstyles",
+        "name_localized": "Hairstyles",
+        "date_added": 0
+      },
+      {
+        "name": "Shadowheart",
+        "name_localized": "Shadowheart",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 7630006
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 7630006
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 7630006
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 7630006
+      }
+    ]
+  },
+  {
     "id": 5979387,
     "game_id": 6715,
     "name": "Tail Accessories",
@@ -176023,6 +176651,159 @@
     ]
   },
   {
+    "id": 6196807,
+    "game_id": 6715,
+    "name": "Kereska's Chosen - Armor and Camp Clothing",
+    "name_id": "kereskas-chosen",
+    "summary": "Part of the draconic trinity set for 2026's modathon. Kereska's chosen is a mage clothing set + staff where the celestial and shadow converge.",
+    "description": "<div>\n<div style=\"text-align:center;\">\n<div><img src=\"https://i.ibb.co/KjZ8VJ5F/2026-week-1-Celestial-Shadows.png\" alt=\"2026-week-1-Celestial-Shadows.png\"></div>\n</div>\n</div>\n<div style=\"text-align:center;\">\n<blockquote><strong><u>DRACONIC TRINITY</u></strong><br><br><a href=\"https://mod.io/g/baldursgate3/m/naerys-asgorath#description\"><strong>Asgorath</strong></a> by <a href=\"https://mod.io/g/baldursgate3/u/naerys1\">Naerys</a><br><a href=\"https://mod.io/g/baldursgate3/m/falazure-clothing-and-light-armor#description\"><strong>Falazure</strong></a> by <a href=\"https://mod.io/g/baldursgate3/u/onyxia23\">onyx</a><br><strong>Kereska's Chosen</strong> by <a href=\"https://mod.io/u/khaleesinz/\">khaleesinz</a> <span style=\"font-size:xx-small;\">[your's truly]<br></span></blockquote>\n</div>\n<p><span style=\"color:#d4d4d8;\">Hello and welcome to my contribution to 2026's modathon! It's part of a group mod with Onyx and Naerys with mine being Kereska's Chosen. A clothing set(was thinking of magic casters so it's just clothing) where the celestial and shadow meet in the middle. Neither side is inherently good or evil but one cannot exist without the other. Inspired by Kereska herself, the draconic goddess of magic and magical creativity. The armor was made specifically to be if both themes of celestial and shadow were to join together as one.</span><br><br><span style=\"color:#d4d4d8;\">The set is available to BT1. BT3, fem gith, fem dragonborn, fem gnomes and BT1 TMTS. The mask is currently only available to BT1 and BT3. I can do other body types in future updates if there's any body types out there that people would want. Each piece has a dyeable and non dyeable version except for the mask. That one is dyeable by default. Also comes with a staff called Theurgy. There's only a legendary version of the staff unlike my regular way of doing things where I add a rare version as well. I can make a weaker version if there's a request for it. The armor was intended to be special when creating all the stats but it might not be everyone's preference so I recommend transmog if you just like the aesthetics. </span><br><br><strong>Some few notable things for the set:</strong></p>\n<ul>\n<li>It's clothing set no additional protection. </li>\n<li>The passives Spellmight(on the gloves) and Kereska's Clarity(on Theurgy) have to be toggled on to be used. You might have to drag the passives into your hotbar. </li>\n<li>Kereska's Clarity specifically has to be toggled every single time you want to use it since it toggles off after every time you use it. This is to avoid permanent mind sanctuary's issue of never going away even when the staff is unequipped and the glowing eyes that stay on forever. </li>\n<li>Theurgy comes with a signature spell, Theurgy's Attunement. It can be cast once per battle.</li>\n<li>The heels come with a special version of misty step where you can cast it without expending a spell slot once per turn with a slightly bigger teleport radius. I wanted it this way to give a chance for a different type of play style for a caster.</li>\n<li>Last but not least, have fun and enjoy!</li>\n</ul>\n<p><br><strong>Everything can be found in Arcane's Revelry and you can acquire that chest in these places:</strong></p>\n<ul>\n<li>The tutorial chest</li>\n<li>Arron(Act I, Emerald Grove) </li>\n<li>Talli(Act II, Last Light Inn) </li>\n<li>Fytz(Act III, Stornshore Armoury, Lower City)</li>\n</ul>\n<p><br>Thank you so much, Onyx, for giving <a href=\"https://www.fab.com/listings/fb3de254-e1fa-4b0a-8f44-b48e2d893490\" rel=\"nofollow\">these assets</a> by  <a href=\"https://www.fab.com/sellers/Hisqie%20Furqoni86\" rel=\"nofollow\">Hisqie Furqoni86</a> to me 💙<br><br>And a super thank you Onyx and Naerys for allowing me to be a part of this group and work together with you guys. It was so much fun and such a huge honor to be able to place my name next to both of yours and offer up something beautiful to the community. <br><br>A lot of love and work was put into this. There is a chance I could have missed something silly so let me know if anything is acting funky. There is some clipping that is simply unavoidable. The heels might look strange in certain poses. What was supposed to be a simple solution to this turned to be not simple at all just cause of how the mesh of this armor is honestly cursed. I hope you all don’t mind it. <br><br>I also did my best with the cloth physics but I know it's not perfect(I'm looking specifically at you, <em>cape</em>) As my skills get better over time, I might update the physics once I'm able to make it a lot smoother.<br><br>With that being said, I hope you all like Kereska's Chosen <span style=\"color:#134f5c;\"> .✦ ݁˖ </span></p>",
+    "date_added": 1783356839,
+    "date_updated": 1797936529,
+    "date_live": 1783366873,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/kereskas-chosen",
+    "submitted_by": {
+      "id": 56591197,
+      "name_id": "khaleesinz",
+      "username": "khaleesinz",
+      "profile_url": "https://mod.io/u/khaleesinz",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/2504/56591197/crop_100x100/bg3_dx11_2025-09-22_17-07-53_72.1.png"
+    },
+    "modfile": {
+      "id": 7933692,
+      "mod_id": 6196807,
+      "version": "1.0.0.4",
+      "filename": "kereskaschosen_76a6c795-3591-6-7s2o.zip",
+      "changelog": null,
+      "date_added": 1783356864,
+      "date_updated": 0,
+      "date_scanned": 1783356983,
+      "filesize": 72405068,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "modimage.png",
+      "original": "https://image.modcdn.io/mods/1794/6196807/modimage.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/1794/6196807/crop_320x180/modimage.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/1794/6196807/crop_640x360/modimage.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/1794/6196807/crop_1280x720/modimage.png"
+    },
+    "tags": [
+      {
+        "name": "Equipment",
+        "name_localized": "Equipment",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Body Type 1",
+        "name_localized": "Body Type 1",
+        "date_added": 0
+      },
+      {
+        "name": "Body Type 3",
+        "name_localized": "Body Type 3",
+        "date_added": 0
+      },
+      {
+        "name": "Dragonborn",
+        "name_localized": "Dragonborn",
+        "date_added": 0
+      },
+      {
+        "name": "Drow",
+        "name_localized": "Drow",
+        "date_added": 0
+      },
+      {
+        "name": "Elf",
+        "name_localized": "Elf",
+        "date_added": 0
+      },
+      {
+        "name": "Githyanki",
+        "name_localized": "Githyanki",
+        "date_added": 0
+      },
+      {
+        "name": "Gnome",
+        "name_localized": "Gnome",
+        "date_added": 0
+      },
+      {
+        "name": "Human",
+        "name_localized": "Human",
+        "date_added": 0
+      },
+      {
+        "name": "Half-Elf",
+        "name_localized": "Half-Elf",
+        "date_added": 0
+      },
+      {
+        "name": "Tiefling",
+        "name_localized": "Tiefling",
+        "date_added": 0
+      },
+      {
+        "name": "Armor",
+        "name_localized": "Armor",
+        "date_added": 0
+      },
+      {
+        "name": "Weapons",
+        "name_localized": "Weapons",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 7933692
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 7933692
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 7933692
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 7933692
+      }
+    ]
+  },
+  {
     "id": 6197209,
     "game_id": 6715,
     "name": "NAERYS: Asgorath",
@@ -176748,6 +177529,232 @@
     ]
   },
   {
+    "id": 6210967,
+    "game_id": 6715,
+    "name": "Gloomy Bob - shorter haircut for Shadowheart",
+    "name_id": "sgt-gloomy-flower-bob-haircut-for-shadowheart",
+    "summary": "Alternative hairstyle for Shadowheart in Acts 1 and 2",
+    "description": "<p><span style=\"font-size:large;\">🔮 I just wanted to see our Shart with shorter hair, and I loved it!</span></p>\n<p>🔮 Has physics</p>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-gloomy-flower-new-hair-for-shadowheart\">Long hair for her in Acts 1/2</a></h3>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-moon-flower-bob-haircut-for-shadowheart-act-3\">Bob haircut for Act 3</a></h3>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-moon-flower-new-hair-for-selunite-shadowheart\">Long Selunite hairstyle for Act 3</a></h3>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-dark-flower-new-hair-for-dj-shadowheart\">Long Dark Justiciar hairstyle for Act 3</a></h3>",
+    "date_added": 1783785533,
+    "date_updated": 1797936432,
+    "date_live": 1783933979,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/sgt-gloomy-flower-bob-haircut-for-shadowheart",
+    "submitted_by": {
+      "id": 55809654,
+      "name_id": "sweetgenerousthingsmods",
+      "username": "SweetGenerousThingsMods",
+      "profile_url": "https://mod.io/u/sweetgenerousthingsmods",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/a5cb/55809654/crop_100x100/baldursgate3screenshot20261103-.png"
+    },
+    "modfile": {
+      "id": 7954189,
+      "mod_id": 6210967,
+      "version": "1.0.0.1",
+      "filename": "gloomyflower_5abc16d8-5acc-476-h8yp.zip",
+      "changelog": null,
+      "date_added": 1783785540,
+      "date_updated": 0,
+      "date_scanned": 1783785548,
+      "filesize": 2360123,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/9d04/6210967/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/9d04/6210967/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/9d04/6210967/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/9d04/6210967/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Characters",
+        "name_localized": "Characters",
+        "date_added": 0
+      },
+      {
+        "name": "Overhaul",
+        "name_localized": "Overhaul",
+        "date_added": 0
+      },
+      {
+        "name": "Patch 8 Tested",
+        "name_localized": "Patch 8 Tested",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Hairstyles",
+        "name_localized": "Hairstyles",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      },
+      {
+        "name": "Shadowheart",
+        "name_localized": "Shadowheart",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 7954189
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 7954189
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 7954189
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 7954189
+      }
+    ]
+  },
+  {
+    "id": 6210992,
+    "game_id": 6715,
+    "name": "Moon Bob - shorter hair for Shadowheart in Act 3",
+    "name_id": "sgt-moon-flower-bob-haircut-for-shadowheart-act-3",
+    "summary": "Bob haircut for Selunite/Dark Justiciar Shadowheart",
+    "description": "<p>🌑 Has physics</p>\n<p>🌑 Works for Selunite and Dark Justiciar paths</p>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-moon-flower-new-hair-for-selunite-shadowheart\">Long Selunite hairstyle for Act 3</a></h3>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-dark-flower-new-hair-for-dj-shadowheart\">Long Dark Justiciar hairstyle for Act 3</a></h3>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-gloomy-flower-bob-haircut-for-shadowheart\">Bob haircut for Acts 1/2</a></h3>\n<h3><a href=\"https://mod.io/g/baldursgate3/m/sgt-gloomy-flower-new-hair-for-shadowheart\">Long hairstyle for Acts 1/2</a></h3>",
+    "date_added": 1783786060,
+    "date_updated": 1797936617,
+    "date_live": 1783934008,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/sgt-moon-flower-bob-haircut-for-shadowheart-act-3",
+    "submitted_by": {
+      "id": 55809654,
+      "name_id": "sweetgenerousthingsmods",
+      "username": "SweetGenerousThingsMods",
+      "profile_url": "https://mod.io/u/sweetgenerousthingsmods",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/a5cb/55809654/crop_100x100/baldursgate3screenshot20261103-.png"
+    },
+    "modfile": {
+      "id": 7954206,
+      "mod_id": 6210992,
+      "version": "1.1.0.1",
+      "filename": "moonflower_ab72bbfe-5cc2-4120-dk6m.zip",
+      "changelog": null,
+      "date_added": 1783786076,
+      "date_updated": 0,
+      "date_scanned": 1783786089,
+      "filesize": 3749668,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/4b38/6210992/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/4b38/6210992/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/4b38/6210992/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/4b38/6210992/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Characters",
+        "name_localized": "Characters",
+        "date_added": 0
+      },
+      {
+        "name": "Overhaul",
+        "name_localized": "Overhaul",
+        "date_added": 0
+      },
+      {
+        "name": "Patch 8 Tested",
+        "name_localized": "Patch 8 Tested",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Hairstyles",
+        "name_localized": "Hairstyles",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      },
+      {
+        "name": "Shadowheart",
+        "name_localized": "Shadowheart",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 7954206
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 7954206
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 7954206
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 7954206
+      }
+    ]
+  },
+  {
     "id": 6216686,
     "game_id": 6715,
     "name": "Ember's Armoury - Steel Rose Rapiers",
@@ -176960,6 +177967,606 @@
       {
         "platform": "ps5",
         "modfile_live": 8042796
+      }
+    ]
+  },
+  {
+    "id": 6225922,
+    "game_id": 6715,
+    "name": "Noah Combat Behavior Fix",
+    "name_id": "noah-combat-behavior-fix",
+    "summary": "Fixes AI-controlled characters freezing, skipping their turn, or standing idle in combat. Works with any AI mod. Works for allies, summons, followers and AI-companion mods, its safe to add or remove mid-playthrough.",
+    "description": "<ul><li><br></li><li><strong>This mod work by resetting the character behavior, it does not skip its turn.<br><br></strong><br></li><li><strong>This mod is safe to install or remove mid campaign.<br><br></strong><br></li><li><strong>It is compatible with any AI mod.<br><br></strong><br></li><li><strong>It work with Allies or Hostile NPCs</strong><br></li></ul>",
+    "date_added": 1784223803,
+    "date_updated": 1797936334,
+    "date_live": 1784226944,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/noah-combat-behavior-fix",
+    "submitted_by": {
+      "id": 56217176,
+      "name_id": "modiouser3ywe0p",
+      "username": "iNoah01",
+      "profile_url": "https://mod.io/u/modiouser3ywe0p",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/299b/56217176/crop_100x100/100.png"
+    },
+    "modfile": {
+      "id": 8018554,
+      "mod_id": 6225922,
+      "version": "1.0.0.9",
+      "filename": "noah_combat_behavior_fix_a7a6f-6tde.zip",
+      "changelog": null,
+      "date_added": 1785069107,
+      "date_updated": 0,
+      "date_scanned": 1785070330,
+      "filesize": 17805595,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/d161/6225922/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/d161/6225922/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/d161/6225922/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/d161/6225922/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Quality of Life",
+        "name_localized": "Quality of Life",
+        "date_added": 0
+      },
+      {
+        "name": "Overhaul",
+        "name_localized": "Overhaul",
+        "date_added": 0
+      },
+      {
+        "name": "Patch 8 Tested",
+        "name_localized": "Patch 8 Tested",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 8018554
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 8018554
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 8018554
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 8018554
+      }
+    ]
+  },
+  {
+    "id": 6229294,
+    "game_id": 6715,
+    "name": "A Touch Of Fey - Weapons Pack",
+    "name_id": "a-touch-of-fey",
+    "summary": "Adds a pack of fey touched weapons.(1 longbow, 1 quarterstaff, 1 dagger, 1 longsword, and 1 greataxe)",
+    "description": "<p style=\"text-align:center;\"><img src=\"https://i.postimg.cc/C1PPYSY6/2026-week-4-Fey-Labyrinths.png\" alt=\"\" width=\"800\" height=\"420\"></p>\n<blockquote>\n<p style=\"text-align:center;\"><em>a hint of charm, a pinch of fright, and a touch of fey</em></p>\n</blockquote>\n<p>Hello and welcome to my last minute, spontaneous contribution to the last week of 2026's modathon! It's a set of fey inspired weapons. I figured I should get back to my roots and release another weapons pack. This was just the perfect excuse. The set includes a longbow, a quarterstaff, a dagger, a longsword and a greataxe! I left it as just that but might be inclined to adding more is someone has any cool ideas. <br><br><strong>Some few notable things for this weapons pack:</strong></p>\n<ul>\n<li>I'm not going to get into the details of why there's 2 versions of the longbow. You can go on my <a href=\"https://mod.io/g/baldursgate3/m/heartstrings-a-musical-bow-for-all#description\">heartstrings</a> mod page if you want a detailed explanation. Just make sure male drow and elves use the M version and female drow and elves use the F version.</li>\n<li>The bowstring isn't as rigid as I would have liked it when pulling the string. For whatever reason the string is more on the curved side and any more tweaks I would try to do to the bow and it would blowup.(quite literally. The bow looked like it exploded)</li>\n<li>All weapons share pretty much the same passives except for the quarterstaff just cause staves aren't really used to be melee weapons.</li>\n<li>I made dyeable versions for 4 of the 5 weapons. Only the greataxe isn't dyeable(but I can make it dyeable if someone reaaally wants it). It's my first time doing dyeable weapons.</li>\n<li>The weapons are all packed in a chest called the <em><span style=\"color:#3c78d8;\">\"Beguiling Chest\"</span></em>.</li>\n</ul>\n<p><strong><u>You can acquire the Beguiling Chest in these locations:</u></strong></p>\n<ul>\n<li>The tutorial chest</li>\n<li>Arron(Act I, Emerald Grove)  </li>\n<li>Talli(Act II, Last Light Inn)  </li>\n<li>Entharl Danthelon(Act III, Wyrm's Crossing) </li>\n</ul>\n<p>The assets are not of my own. They were gifted to me. The only thing I can take 100% credit for is animating the bow, creating the passives and making the weapons dyeable. I had a lot of fun with this and hope you all enjoy having a little extra fey flavor to your playthroughs  <span style=\"color:#38761d;\">.✦ ݁˖ </span></p>",
+    "date_added": 1784323051,
+    "date_updated": 1797936048,
+    "date_live": 1784761408,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/a-touch-of-fey",
+    "submitted_by": {
+      "id": 56591197,
+      "name_id": "khaleesinz",
+      "username": "khaleesinz",
+      "profile_url": "https://mod.io/u/khaleesinz",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/2504/56591197/crop_100x100/bg3_dx11_2025-09-22_17-07-53_72.1.png"
+    },
+    "modfile": {
+      "id": 8002999,
+      "mod_id": 6229294,
+      "version": "1.0.0.4",
+      "filename": "atouchoffey_b9807609-284b-9978-0pic.zip",
+      "changelog": null,
+      "date_added": 1784761011,
+      "date_updated": 0,
+      "date_scanned": 1784761226,
+      "filesize": 124944831,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/8d58/6229294/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/8d58/6229294/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/8d58/6229294/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/8d58/6229294/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Equipment",
+        "name_localized": "Equipment",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Weapons",
+        "name_localized": "Weapons",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 8002999
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 8002999
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 8002999
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 8002999
+      }
+    ]
+  },
+  {
+    "id": 6249694,
+    "game_id": 6715,
+    "name": "Flora Fey Dress",
+    "name_id": "elle-flora-fey-dress",
+    "summary": "BT1 outfit consisting of dress, wings, necklace and crown.",
+    "description": "<div><img src=\"https://images-ext-1.discordapp.net/external/3hZUTnXi67Hp6Sx1L3PlUCqHOPRalsxWIwusfYGd8ns/https/i.ibb.co/gbMZGFpt/2026-week-4-Fey-Labyrinths.png?format=webp&amp;quality=lossless\" alt=\"2026-week-4-Fey-Labyrinths.png?format=webp&amp;quality=lossless\"></div>\n<p><br><br><br><span style=\"font-size:large;\"><strong>Description</strong></span><br>This outfit was specifically made for the last theme of modathon :3 I am really proud of how it turned out!<br>BT1 normies only. All parts are fully dyeable, have custom icons and loot meshes. All found in the tutorial chest.<br>Flora fey dress - body slot<br>Flora fey crown - head slot<br>Flora fey wings - cloak slot<br>Flora fey necklace - gloves slot<br><br>You can change slots with the <a href=\"https://www.nexusmods.com/baldursgate3/mods/19642\" rel=\"nofollow\">Slots </a>mod :3 I highly recommend it!<br><br><br><span style=\"font-size:large;\"><strong>Shout outs</strong></span><br><span style=\"font-size:medium;\">Thanks to Lynia for her amazing satin substance material :3</span></p>",
+    "date_added": 1784920032,
+    "date_updated": 1797936376,
+    "date_live": 1784920032,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/elle-flora-fey-dress",
+    "submitted_by": {
+      "id": 47027835,
+      "name_id": "elledwyn",
+      "username": "Elledwyn",
+      "profile_url": "https://mod.io/u/elledwyn",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/726b/47027835/crop_100x100/10981a3b4dcb890764553f8e72a6f73.png"
+    },
+    "modfile": {
+      "id": 8010945,
+      "mod_id": 6249694,
+      "version": "1.0.0.8",
+      "filename": "elle_flora_fey_dress_38d987ed-0xvr.zip",
+      "changelog": null,
+      "date_added": 1784920053,
+      "date_updated": 0,
+      "date_scanned": 1784920132,
+      "filesize": 39751083,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/e3be/6249694/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/e3be/6249694/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/e3be/6249694/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/e3be/6249694/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Equipment",
+        "name_localized": "Equipment",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Armor",
+        "name_localized": "Armor",
+        "date_added": 0
+      },
+      {
+        "name": "Other",
+        "name_localized": "Other",
+        "date_added": 0
+      },
+      {
+        "name": "English",
+        "name_localized": "English",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      },
+      {
+        "name": "Spring",
+        "name_localized": "Spring",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 8010945
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 8010945
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 8010945
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 8010945
+      }
+    ]
+  },
+  {
+    "id": 6254929,
+    "game_id": 6715,
+    "name": "Sister Collection - Reithwin Rebel Heads",
+    "name_id": "sister-collection-reithwin-rebel-heads",
+    "summary": "Ashby and Esme heads for S1 and S3 body types. Supported races: Drow, Dwarf, Elf, Half-Elf, Human, and Tiefling.",
+    "description": "<h3><em><strong>Their Lore / Story:</strong></em></h3>\n<p>Their family escaped Reithwin before the Shadow Curse took hold. <br>Over the generations, the story of their lost home became part of their family's identity.</p>\n<p><strong>Ashby</strong> and <strong>Esme</strong> call themselves \"Reithwin Rebels\". <br>Though they never saw the town themselves. <br>They grew up hearing stories of bustling markets, and the tragedy that erased it from the map.<br><br><strong><em>Additional information:</em></strong><br>Ashby and Esme heads for S1 and S3 body types. <br>Supported races: Drow, Dwarf, Elf, Half-Elf, Human, and Tiefling. <br>I do plan to added Halfling, and Gnome but it'll have to wait.<br><br><br></p>",
+    "date_added": 1785065075,
+    "date_updated": 1797936082,
+    "date_live": 1785065075,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/sister-collection-reithwin-rebel-heads",
+    "submitted_by": {
+      "id": 34781963,
+      "name_id": "tabbledabble",
+      "username": "Tabble_Dabble",
+      "profile_url": "https://mod.io/u/tabbledabble",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/a259/34781963/crop_100x100/tabbledabble_none_53800eb7-5615.png"
+    },
+    "modfile": {
+      "id": 8018396,
+      "mod_id": 6254929,
+      "version": "1.0.0.3",
+      "filename": "sistercollection_reithwinrebel-0uke.zip",
+      "changelog": null,
+      "date_added": 1785065095,
+      "date_updated": 0,
+      "date_scanned": 1785065294,
+      "filesize": 84350955,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "mod_publish_logo.png",
+      "original": "https://image.modcdn.io/mods/818a/6254929/mod_publish_logo.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/818a/6254929/crop_320x180/mod_publish_logo.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/818a/6254929/crop_640x360/mod_publish_logo.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/818a/6254929/crop_1280x720/mod_publish_logo.png"
+    },
+    "tags": [
+      {
+        "name": "Customisation",
+        "name_localized": "Customisation",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Heads",
+        "name_localized": "Heads",
+        "date_added": 0
+      },
+      {
+        "name": "Body Type 1",
+        "name_localized": "Body Type 1",
+        "date_added": 0
+      },
+      {
+        "name": "Body Type 3",
+        "name_localized": "Body Type 3",
+        "date_added": 0
+      },
+      {
+        "name": "Drow",
+        "name_localized": "Drow",
+        "date_added": 0
+      },
+      {
+        "name": "Dwarf",
+        "name_localized": "Dwarf",
+        "date_added": 0
+      },
+      {
+        "name": "Elf",
+        "name_localized": "Elf",
+        "date_added": 0
+      },
+      {
+        "name": "Human",
+        "name_localized": "Human",
+        "date_added": 0
+      },
+      {
+        "name": "Half-Elf",
+        "name_localized": "Half-Elf",
+        "date_added": 0
+      },
+      {
+        "name": "Tiefling",
+        "name_localized": "Tiefling",
+        "date_added": 0
+      },
+      {
+        "name": "English",
+        "name_localized": "English",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 8018396
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 8018396
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 8018396
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 8018396
+      }
+    ]
+  },
+  {
+    "id": 6264096,
+    "game_id": 6715,
+    "name": "Spineful: Forgotten Armoury Part IV",
+    "name_id": "spineful",
+    "summary": "Adds the Vicious Thorn Dagger that can evolve into Spineful, a Greatsword.",
+    "description": "<div><strong><span style=\"color:#93c47d;\"><span style=\"font-size:x-large;\">Part of the July 2026 Modathon<br></span></span></strong><span style=\"font-size:large;\"><strong>Created in collaboration with <a href=\"https://www.nexusmods.com/profile/Lyniara\">Lynia</a>.<br></strong></span><span style=\"font-size:large;\"><strong><u>Mod also available on <a href=\"https://www.nexusmods.com/baldursgate3/mods/24128\">Nexus Mods</a>.<br><br></u></strong></span><span style=\"font-size:large;\">This mod adds the </span><strong><span style=\"font-size:large;\"><em><span style=\"color:#93c47d;\">Vicious Thorn</span></em></span></strong><span style=\"font-size:large;\">, a hag-themed poison dagger, that can transform into </span><span style=\"font-size:large;\"><strong><span style=\"color:#93c47d;\"><em>Spineful</em></span></strong></span><span style=\"font-size:large;\">, a poison greatsword.<br></span><span style=\"font-size:large;\">Both weapons are entirely dyable. Use dyes that support glow to change the color of the glow.<br><br></span>Please note there may be some issues with the dye resetting if you unequip the weapon. If that happens just dye the weapon again.<br><span style=\"font-size:medium;\">Recommended dye mods that change the glow color:<br></span><span style=\"font-size:medium;\">- <a href=\"https://mod.io/g/baldursgate3/m/p4-custom-dyes#description\">P4 Custom Dyes by Padme4000</a><br><br><br></span><span style=\"font-size:large;\"><span style=\"color:#cc4125;\">🌿 <strong>Where to find </strong>🌿<br></span></span><span style=\"font-size:large;\"><strong>⟡ Act 1</strong> <strong>⟡</strong>  You will find the <strong><em><span style=\"color:#93c47d;\">Vicious Thorn dagger</span></em> </strong>impaled on a corpse in the <em>Overgrown Tunnel</em>, under the Hag's hut (see screenshots for more info).<br><br></span><span style=\"font-size:large;\"><strong>⟡ Act 3</strong> <strong>⟡</strong>  Head into the basement of <em>The Blushing Mermaid</em> in the <em>Lower City</em> and turn the <strong><em><span style=\"color:#93c47d;\">Vicious Thorn dagger</span></em> </strong>into the greatsword <strong><span style=\"color:#93c47d;\"><em>Spineful</em></span></strong> by using the cauldron you find there (see screenshots for more info).<br><br><br></span><span style=\"font-size:large;\"><span style=\"color:#cc4125;\">🌿 <strong>Stats</strong> 🌿<br></span></span><span style=\"font-size:large;\">Both weapons have poison and piercing-related stats. Spineful has a custom spell that allows you to conjure a barrage of thorns that explode. Read the detailed stats in the mod images!<br><br><br></span><span style=\"font-size:large;\"><span style=\"color:#cc4125;\">🌿 <strong>Installation / Uninstallation </strong>🌿<br></span></span><span style=\"font-size:large;\">It's fine to install this mod on existing saves, but uninstalling it mid playthrough is not recommended and could break your save.<br><br><br></span><span style=\"font-size:large;\"><span style=\"color:#cc4125;\">🌿 <strong>Permissions</strong> 🌿<br></span></span><span style=\"font-size:large;\">Please do not share or reupload.<br></span><span style=\"font-size:large;\">Please ask before modifying the mod for personal use.<br></span><span style=\"font-size:large;\">Credit is appreciated if you take pictures with this mod.<br><br><br></span><span style=\"font-size:large;\"><span style=\"color:#cc4125;\">🌿 <strong>Credits</strong> 🌿<br></span></span><span style=\"font-size:large;\">Item visuals by <a href=\"https://www.nexusmods.com/profile/Lyniara\">Lynia</a> <br></span><span style=\"font-size:large;\">Custom stats, spells and spell VFX by RevolutionScribe<br><br></span>Mods used in screenshots:<br>- Basket Full of Equipment<br>- EasyCheat<br>- Lighty Lights<br><br><br><span style=\"font-size:large;\"><strong>⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘<br><br></strong></span><span style=\"font-size:large;\"><strong>F O R G O T T E N    A R M O U R Y<br></strong></span><em>Weapons forgotten by all, waiting for you to find them.<br><br></em><span style=\"font-size:large;\"><strong><a href=\"https://mod.io/g/baldursgate3/m/forsaken-shard#description\"><u>Part I - Forsaken Shard</u></a></strong></span><span style=\"font-size:large;\"><strong><br><a href=\"https://mod.io/g/baldursgate3/m/ardeos-jawbone#description\"><u>Part II - Ardeo's Jawbone</u></a></strong></span><span style=\"font-size:large;\"><strong><br><a href=\"https://mod.io/g/baldursgate3/m/shifting-sands-staff-desert-mage-outfit#description\"><u>Part III - Shifting Sands</u></a><br></strong></span><span style=\"font-size:large;\"><strong>Part IV - Spineful<br><br></strong></span><span style=\"font-size:large;\"><strong>⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘<br><br></strong></span></div>",
+    "date_added": 1785324126,
+    "date_updated": 1797936013,
+    "date_live": 1785325948,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/spineful",
+    "submitted_by": {
+      "id": 44553098,
+      "name_id": "revolutionscribe",
+      "username": "RevolutionScribe",
+      "profile_url": "https://mod.io/u/revolutionscribe",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/237f/44553098/crop_100x100/durgeicon.png"
+    },
+    "modfile": {
+      "id": 8068235,
+      "mod_id": 6264096,
+      "version": "1.0.0.5",
+      "filename": "lyra_lyn_spineful_e03e92e9-c83-5pwz.zip",
+      "changelog": "Removed the One Time Reward that caused a duplicate dagger to spawn in the camp chest.",
+      "date_added": 1786098330,
+      "date_updated": 0,
+      "date_scanned": 1786098409,
+      "filesize": 36513467,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 1
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 1
+        },
+        {
+          "platform": "ps5",
+          "status": 1
+        }
+      ]
+    },
+    "logo": {
+      "filename": "00_modio1.1.png",
+      "original": "https://image.modcdn.io/mods/8574/6264096/00_modio1.1.png",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/8574/6264096/crop_320x180/00_modio1.1.png",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/8574/6264096/crop_640x360/00_modio1.1.png",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/8574/6264096/crop_1280x720/00_modio1.1.png"
+    },
+    "tags": [
+      {
+        "name": "Equipment",
+        "name_localized": "Equipment",
+        "date_added": 0
+      },
+      {
+        "name": "Spells",
+        "name_localized": "Spells",
+        "date_added": 0
+      },
+      {
+        "name": "Visual Effects",
+        "name_localized": "Visual Effects",
+        "date_added": 0
+      },
+      {
+        "name": "Patch 8 Tested",
+        "name_localized": "Patch 8 Tested",
+        "date_added": 0
+      },
+      {
+        "name": "Available on Mac and Console",
+        "name_localized": "Available on Mac and Console",
+        "date_added": 0
+      },
+      {
+        "name": "Barbarian",
+        "name_localized": "Barbarian",
+        "date_added": 0
+      },
+      {
+        "name": "Fighter",
+        "name_localized": "Fighter",
+        "date_added": 0
+      },
+      {
+        "name": "Paladin",
+        "name_localized": "Paladin",
+        "date_added": 0
+      },
+      {
+        "name": "Ranger",
+        "name_localized": "Ranger",
+        "date_added": 0
+      },
+      {
+        "name": "Rogue",
+        "name_localized": "Rogue",
+        "date_added": 0
+      },
+      {
+        "name": "Weapons",
+        "name_localized": "Weapons",
+        "date_added": 0
+      },
+      {
+        "name": "English",
+        "name_localized": "English",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "windows",
+        "modfile_live": 8068235
+      },
+      {
+        "platform": "mac",
+        "modfile_live": 8068235
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 8068235
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 8068235
       }
     ]
   },
@@ -179158,6 +180765,191 @@
       {
         "platform": "windows",
         "modfile_live": 8564213
+      }
+    ]
+  },
+  {
+    "id": 6387263,
+    "game_id": 6715,
+    "name": "Sword Coast Hidden Vault",
+    "name_id": "sword-coast-hidden-vault",
+    "summary": "Loot a vault piece from any slain enemy. A new game starts with the Ring of the Hidden Vault (summons whole armaments) and one Vault Core (draw four, claim one). No prerequisites; disable the source mods it bundles.",
+    "description": "<strong>剑湾秘藏武库</strong>\n<p><strong>《博德之门 3》装备 MOD · Sword Coast Hidden Vault</strong></p>\n<p>把 <strong>10 大主题收藏、254 件装备</strong>合进一座秘藏武库：击杀敌人按等级/Boss 分档掉落，使用「秘藏晶核」打开原生奖励窗口四选一，开局还赠一枚能召唤整套兵装的戒指。</p>\n<h3><strong>这是什么</strong></h3>\n<p>将原本分散的多套主题兵装与剑湾收藏整合为同一个 MOD，共用同一套掉落派发、抽卡与召唤入口。不需要再逐个安装、也不用满地图找箱子。</p>\n<p><strong>最新收录</strong>：闪电浪人传奇袋与抽卡池新增传奇巨剑 <strong>「阿纳瑟玛之刃（Anathema）」</strong>——带晶脉能量流与原生电弧特效，具备雷霆充能、无视闪电抗性/免疫、重击落雷与专属武器动作「弑神一击」（附带天雷轰击与周围 3m 溅射）。</p>\n<hr>\n<h3><strong>三条获取途径</strong></h3>\n<h4><strong>1 · 开局即得</strong></h4>\n<p>新建游戏、正式进入序章后，背包里会自动发放 <strong>「秘藏武库之戒」×1</strong> 与 <strong>「秘藏晶核」×1</strong>（每个存档只发一次，读档或跨章不会重复补发）。教程宝箱里另有一枚戒指。</p>\n<blockquote class=\"relative my-2 ps-4 before:absolute before:inset-y-0 before:start-0 before:w-1 before:rounded-full before:bg-border\">\n<p>捏脸界面不会发放——创建角色时还没有正式的玩家角色，赠礼会在进入游戏后才落入背包。</p>\n</blockquote>\n<h4><strong>2 · 秘藏武库之戒：召唤整套兵装</strong></h4>\n<p>戴上戒指后，技能栏会多出 <strong>1 格法术容器</strong>，点开即可看到 <strong>10 个召唤项</strong>，每项均有专属手绘法术图标，召唤出的箱子永久留在背包里：</p>\n<div>\n<div>\n<div> </div>\n</div>\n<div>\n<div>\n<table class=\"md-table-el min-w-full border-separate border-spacing-0\">\n<thead>\n<tr>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">召唤项</th>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">眠蛇蚀毒武库</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">兵装箱，11 件</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">闪电浪人·武装收藏</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">4 只品质袋（<strong>传奇 14 件含阿纳瑟玛之刃</strong> / 珍奇 13 / 稀有 13 / 精良 13）</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">强化召唤武器收藏</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">4 枚共鸣石（按品质各解锁一档强化武器召唤）</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">蚀月双生·武装收藏</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">蚀月双生系列收藏（长矛「无月夜」与多只主题子箱）</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">巴尔的谋杀武装</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">狱火骑士收藏箱，12 件</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">多洛的谋杀武装</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">3 只布袋（三章各 12 件，共 36 件）</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">霜舞者的冰晶宝匣</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">收藏箱，11 件冰装</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">剑湾秘藏装备</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">剑湾装备匣（头盔 5 / 胸甲 10 / 护手 12 / 战靴 5，共 32 件）</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">阿拉贝尔的家当匣</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">收藏匣，15 件</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">至上真神武装</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">神铸收藏箱，15 件</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n</div>\n<h4><strong>3 · 战斗掉落与秘藏晶核</strong></h4>\n<ul>\n<li><strong>击杀掉落</strong>：击败敌人即有机会掉落武库藏品，按<strong>敌人等级</strong>分档抽取——等级越高，出高品质的概率越高；<strong>名单内的 Boss 单独一档</strong>，无论等级都可能掉落传奇装备。</li>\n<li><strong>秘藏晶核</strong>：在背包中右键点【使用】，打开游戏<strong>原生奖励选择窗口</strong>，从武库全池中抽出 4 件候选装备，<strong>四选一</strong>带走一件（不消耗动作）。每次消耗 1 枚晶核，后续可通过搜刮尸体掉落补充。</li>\n</ul>\n<hr>\n<h3><strong>装备品质池（共 254 件）</strong></h3>\n<div>\n<div>\n<div> </div>\n</div>\n<div>\n<div>\n<table class=\"md-table-el min-w-full border-separate border-spacing-0\">\n<thead>\n<tr>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">品质</th>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">颜色</th>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">件数</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">精良 Uncommon</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">绿</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">84</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">稀有 Rare</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">蓝</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">52</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">珍奇 Very Rare</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">紫</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">49</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">传奇 Legendary</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">橙</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">69</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n</div>\n<p>同一品质池内等概率抽取；抽卡池 <code class=\"whitespace-pre-wrap\">SCHV_Gacha_All</code> 与四档品质池完全一致（254 件无重复）。</p>\n<hr>\n<h3><strong>安装</strong></h3>\n<ol>\n<li>在模组管理器中导入并启用 <strong>Sword Coast Hidden Vault</strong>（无需任何前置 MOD，不依赖 Script Extender）。</li>\n<li><strong>关闭已整合的独立版本</strong>，避免同名资源互相覆盖：<em>Venombound、Lightning Ronin、Better Summoned Weapons、Eclipse Twins、Hellfire Knight、Dolor Assassination、Frost Dancer</em>。</li>\n<li><strong>请开新档</strong>。本 MOD 包含剧情脚本与任务日志，旧存档会继续沿用开档时编译的数据，可能无法看到新的抽取与掉落流程。</li>\n</ol>\n<h3><strong>兼容与注意</strong></h3>\n<ul>\n<li>与修改同一任务日志（quest journal）的 MOD 可能存在覆盖冲突。</li>\n<li>掉落走游戏原生战利品系统，通常可与其他掉落表 MOD 共存（若同一敌人被多个 MOD 同时派发，掉落会叠加）。</li>\n<li>卸载前请先备份存档；已召唤出来的收藏箱会随存档保留。</li>\n</ul>\n<hr>\n<h2><strong>English</strong></h2>\n<strong>Sword Coast Hidden Vault</strong>\n<p><strong>An equipment mod for Baldur's Gate 3</strong></p>\n<p>Ten themed collections and <strong>254 items</strong> merged into one vault: tiered kill drops by enemy level and boss status, <strong>Vault Cores</strong> that open the game's native pick-one-of-four reward window, and a starting ring that summons entire sets straight into your inventory.</p>\n<h3><strong>What this is</strong></h3>\n<p>Combines multiple themed equipment collections and Sword Coast gear caches into a single mod sharing one loot system, draw pool, and summon ring — no more installing separate paks or hunting down individual chests.</p>\n<p><strong>Latest addition</strong>: the legendary greatsword <strong>Anathema</strong> has been added to the Lightning Ronin Legendary pouch and the Vault Core draw pool, featuring dual-layer blade energy flow + native lightning arcs, Lightning Charge synergy, lightning resistance/immunity bypass, critical sky-strikes, and the once-per-combat weapon action <strong>Godslayer's Verdict</strong> (with a Charge-consuming divine lightning blast in a 3m radius).</p>\n<hr>\n<h3><strong>Three ways to get gear</strong></h3>\n<h4><strong>1 · Start-of-game gift</strong></h4>\n<p>Once you actually enter the prologue of a new game, <strong>Ring of the Hidden Vault ×1</strong> and <strong>Vault Core ×1</strong> are placed in your inventory (once per save — loading or changing acts will not duplicate them). The tutorial chest also holds one extra ring.</p>\n<blockquote class=\"relative my-2 ps-4 before:absolute before:inset-y-0 before:start-0 before:w-1 before:rounded-full before:bg-border\">\n<p>Nothing is handed out during character creation — the gift waits until your character is actually in game.</p>\n</blockquote>\n<h4><strong>2 · Ring of the Hidden Vault — summon whole collections</strong></h4>\n<p>Equip the ring to add <strong>one spell container</strong> to your hotbar containing <strong>10 summons</strong>, each with its own dedicated icon. Summoned chests remain in your inventory permanently:</p>\n<div>\n<div>\n<div> </div>\n</div>\n<div>\n<div>\n<table class=\"md-table-el min-w-full border-separate border-spacing-0\">\n<thead>\n<tr>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Summon</th>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Contents</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Fang and Bane Arsenal</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Armament chest, 11 items</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Lightning Ronin's Arsenal Vault</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">4 rarity pouches (<strong>Legendary 14 incl. Anathema</strong> / Very Rare 13 / Rare 13 / Uncommon 13)</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Summon Better Weapons Collection</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">4 Resonance Stones (one per rarity)</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Eclipse Twins Collection</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Eclipse Twins arsenal (the spear <em>Moonless Night</em> and themed sub-chests)</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Bhaal's Murderous Arsenal</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Hellfire Knight chest, 12 items</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Dolor's Arsenal of Murder</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">3 pouches (12 items per act, 36 total)</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Frost Dancer's Crystal Chest</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Collection chest, 11 frost items</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Sword Coast Cache</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Gear case (5 helmets, 10 cuirasses, 12 gauntlets, 5 boots — 32 total)</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Arabella's Bundle of Belongings</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Collection box, 15 items</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">The Absolute's Armament</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">God-forged gear set, 15 items</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n</div>\n<h4><strong>3 · Combat loot and Vault Cores</strong></h4>\n<ul>\n<li><strong>Kill drops</strong>: defeated enemies can drop vault pieces rolled by <strong>enemy level</strong> — higher levels yield better rarity odds. <strong>Listed bosses roll on a separate tier</strong> and can drop Legendary gear at any level.</li>\n<li><strong>Vault Cores</strong>: right-click a core in your inventory and select <strong>Use</strong> to open the game's <strong>native reward-selection window</strong>, drawing 4 candidates from the full vault pool so you can <strong>pick one of four</strong> (no action consumed). More cores can drop from corpses.</li>\n</ul>\n<hr>\n<h3><strong>Item pool (254 items)</strong></h3>\n<div>\n<div>\n<div> </div>\n</div>\n<div>\n<div>\n<table class=\"md-table-el min-w-full border-separate border-spacing-0\">\n<thead>\n<tr>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Rarity</th>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Colour</th>\n<th class=\"bg-secondary px-3 py-2 text-start font-medium leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Count</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Uncommon</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Green</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">84</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Rare</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Blue</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">52</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Very Rare</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Purple</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">49</td>\n</tr>\n<tr>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Legendary</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">Orange</td>\n<td class=\"px-3 py-2 text-start leading-snug border-t border-b-0 border-s border-e-0 first:border-s-0\">69</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n</div>\n<p>Every item within a rarity pool has an equal chance; the draw pool matches the combined four rarity pools exactly (254 unique entries).</p>\n<hr>\n<h3><strong>Installation</strong></h3>\n<ol>\n<li>Import and enable <strong>Sword Coast Hidden Vault</strong> (no prerequisites; no Script Extender required).</li>\n<li><strong>Disable the bundled standalone mods</strong> to avoid file collisions: <em>Venombound, Lightning Ronin, Better Summoned Weapons, Eclipse Twins, Hellfire Knight, Dolor Assassination, Frost Dancer</em>.</li>\n<li><strong>Start a new game.</strong> The mod includes story scripts and a quest journal; existing saves keep the data compiled at save creation and may not receive the updated draw/drop flow.</li>\n</ol>\n<h3><strong>Compatibility &amp; notes</strong></h3>\n<ul>\n<li>May conflict with other mods that modify the same quest journal.</li>\n<li>Loot uses the game's native treasure system and generally coexists with loot-table mods (drops stack if multiple mods dispatch to the same enemy).</li>\n<li>Back up your saves before uninstalling; summoned chests remain in your save.</li>\n</ul>",
+    "date_added": 1789580469,
+    "date_updated": 1797936253,
+    "date_live": 1789581571,
+    "visible": 1,
+    "status": 1,
+    "dependencies": false,
+    "profile_url": "https://mod.io/g/baldursgate3/m/sword-coast-hidden-vault",
+    "submitted_by": {
+      "id": 34939332,
+      "name_id": "captainplank",
+      "username": "jeffchou",
+      "profile_url": "https://mod.io/u/captainplank",
+      "profile_img_100x100_url": "https://thumb.modcdn.io/members/260f/34939332/crop_100x100/292e5924aff539a28a5b7c70112a938.jpg"
+    },
+    "modfile": {
+      "id": 8634710,
+      "mod_id": 6387263,
+      "version": "1.0.0.25",
+      "filename": "sword_coast_hidden_vault_05583-gohk.zip",
+      "changelog": null,
+      "date_added": 1797707659,
+      "date_updated": 0,
+      "date_scanned": 1797707711,
+      "filesize": 24840370,
+      "platforms": [
+        {
+          "platform": "windows",
+          "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 0
+        }
+      ]
+    },
+    "logo": {
+      "filename": "547bee57eb9d68.jpeg",
+      "original": "https://image.modcdn.io/mods/4da2/6387263/547bee57eb9d68.jpeg",
+      "thumb_320x180": "https://thumb.modcdn.io/mods/4da2/6387263/crop_320x180/547bee57eb9d68.jpeg",
+      "thumb_640x360": "https://thumb.modcdn.io/mods/4da2/6387263/crop_640x360/547bee57eb9d68.jpeg",
+      "thumb_1280x720": "https://thumb.modcdn.io/mods/4da2/6387263/crop_1280x720/547bee57eb9d68.jpeg"
+    },
+    "tags": [
+      {
+        "name": "All Classes",
+        "name_localized": "All Classes",
+        "date_added": 0
+      },
+      {
+        "name": "All Races",
+        "name_localized": "All Races",
+        "date_added": 0
+      },
+      {
+        "name": "Armor",
+        "name_localized": "Armor",
+        "date_added": 0
+      },
+      {
+        "name": "Books",
+        "name_localized": "Books",
+        "date_added": 0
+      },
+      {
+        "name": "Consumables",
+        "name_localized": "Consumables",
+        "date_added": 0
+      },
+      {
+        "name": "Weapons",
+        "name_localized": "Weapons",
+        "date_added": 0
+      },
+      {
+        "name": "Other",
+        "name_localized": "Other",
+        "date_added": 0
+      },
+      {
+        "name": "English",
+        "name_localized": "English",
+        "date_added": 0
+      },
+      {
+        "name": "Chinese (Simplified)",
+        "name_localized": "Chinese (Simplified)",
+        "date_added": 0
+      },
+      {
+        "name": "Chinese (Traditional)",
+        "name_localized": "Chinese (Traditional)",
+        "date_added": 0
+      },
+      {
+        "name": "Modathon 2026",
+        "name_localized": "Modathon 2026",
+        "date_added": 0
+      },
+      {
+        "name": "Astarion",
+        "name_localized": "Astarion",
+        "date_added": 0
+      },
+      {
+        "name": "Gale",
+        "name_localized": "Gale",
+        "date_added": 0
+      },
+      {
+        "name": "Halsin",
+        "name_localized": "Halsin",
+        "date_added": 0
+      },
+      {
+        "name": "Jaheira",
+        "name_localized": "Jaheira",
+        "date_added": 0
+      },
+      {
+        "name": "Karlach",
+        "name_localized": "Karlach",
+        "date_added": 0
+      },
+      {
+        "name": "Lae'zel",
+        "name_localized": "Lae'zel",
+        "date_added": 0
+      },
+      {
+        "name": "Minsc",
+        "name_localized": "Minsc",
+        "date_added": 0
+      },
+      {
+        "name": "Shadowheart",
+        "name_localized": "Shadowheart",
+        "date_added": 0
+      },
+      {
+        "name": "The Dark Urge",
+        "name_localized": "The Dark Urge",
+        "date_added": 0
+      },
+      {
+        "name": "Wyll",
+        "name_localized": "Wyll",
+        "date_added": 0
+      },
+      {
+        "name": "Summons",
+        "name_localized": "Summons",
+        "date_added": 0
+      },
+      {
+        "name": "Other characters / NPCs",
+        "name_localized": "Other characters / NPCs",
+        "date_added": 0
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "mac",
+        "modfile_live": 8267310
+      },
+      {
+        "platform": "xboxseriesx",
+        "modfile_live": 8267310
+      },
+      {
+        "platform": "ps5",
+        "modfile_live": 8267310
+      },
+      {
+        "platform": "windows",
+        "modfile_live": 8634710
       }
     ]
   },
