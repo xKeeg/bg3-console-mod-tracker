@@ -156568,7 +156568,7 @@
     "summary": "Over 100 new vanilla-style weapons, armour and accessories, offering new ways to play and new builds to craft.",
     "description": "<p>Lightweight mod that adds roughly 100 new vanilla-style weapons, armour and accessories, offering new ways to play and new builds to craft. <br><br>All items from this mod have been placed in various locations and vendors throughout the game, and thus can be acquired without any other mods or cheats. In the event of impatience or bugs, the tutorial chest aboard the nautiloid contains a ring that allows you to summon every item in the mod (including unfinished ones).<br><br></p>\n<div><u><strong>COMPATIBILITY</strong></u></div>\n<div>Adding this mod to an existing save may cause anomalies, and incompatibilities with other mods has not yet been tested. Some other existing equipment mods such as FATE may interfere with item spawning from this mod in unexpected ways.</div>\n<div> </div>\n<div>Some items this mod adds edit existing in game effects to allow them to interact with them, such as with the sneak attack and throw actions. This mod should be placed high in load order to allow it to be overwritten by other mods which edit base game features such as these.</div>\n<div> </div>\n<div> </div>\n<div><strong><u>ITEM LOCATIONS</u></strong></div>\n<p><br>A cheat sheet containing all item locations can be found <a href=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vRD_Dumg_erw2Jy7gKEfRZQZ7p3nvpB7mAnU8YepJNyfNdJUJ-N6SJafRRWoc-sI6Kb6xKYSHVdTRUs/pubhtml\" rel=\"nofollow\">here!</a></p>\n<p><br>Feedback and bug reports will be highly appreciated! <br><br><br><br><span style=\"text-decoration:underline;\"><strong>ADDITIONAL LINKS<br></strong></span><a href=\"https://www.nexusmods.com/baldursgate3/mods/20403\" target=\"_blank\" rel=\"noopener noreferrer\">Nexus Page</a><br><em>This mod is the culmination of hundreds of hours of work. If you enjoy the mod, and wish to support its continued development as well as future projects, any support or donations at my <a href=\"https://ko-fi.com/gabunne\" target=\"_blank\" rel=\"noopener noreferrer\">Ko-Fi</a> will be greatly appreciated.<br><br></em></p>",
     "date_added": 1767095903,
-    "date_updated": 1795702061,
+    "date_updated": 1798045833,
     "date_live": 1767097002,
     "visible": 1,
     "status": 1,
@@ -156582,15 +156582,15 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/642d/2715290/crop_100x100/gunga.png"
     },
     "modfile": {
-      "id": 8532814,
+      "id": 8656298,
       "mod_id": 5634978,
-      "version": "1.4.0.83",
-      "filename": "gabsequipment_55647f12-7493-51-98it.zip",
-      "changelog": "Added new warpick, Gravedigger, found inside Lucretious's tent in the Circus of the Last Days in Act 3.\nFixed a typo in the passive description for Wise Razor.\nReduced the additional poison damage of the Toxin Blowgun from 1d6 to 1d4.",
-      "date_added": 1795702043,
+      "version": "1.4.0.84",
+      "filename": "gabsequipment_55647f12-7493-51-fao6.zip",
+      "changelog": "Weave's Talon (dagger)'s passive, Critical Swiftness, will no longer stack its effect multiple times. Subsequent activations will instead overwrite the previous condition.",
+      "date_added": 1798045767,
       "date_updated": 0,
-      "date_scanned": 1795702261,
-      "filesize": 2122733,
+      "date_scanned": 1798045774,
+      "filesize": 2122754,
       "platforms": [
         {
           "platform": "windows",
@@ -156667,7 +156667,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8532814
+        "modfile_live": 8656298
       }
     ]
   },
