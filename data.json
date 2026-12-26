@@ -12354,9 +12354,9 @@
     "name": "Jerinski's Alt Hairs",
     "name_id": "jerinskis-alt-hairs",
     "summary": "Many mohawky mashups for all races and body types.",
-    "description": "<p style=\"text-align:center;\"><strong>Update 24.09.2026</strong></p>\n<p style=\"text-align:center;\">Added 4 new hairs: Murderelf, Cybershart, Fey Frisur, and Wet Cat.</p>\n<p style=\"text-align:center;\">Fixed broken physics on Gobbohawk hairs by simply removing said physics. They weren't needed anyway.</p>\n<p> </p>\n<hr>\n<p> </p>\n<p>Adds <del>29</del> a lot of various goblin and gith based mohawks and undercut hairs. They are autosnapping and will work on all races and body types.</p>\n<p> </p>\n<hr>\n<p> </p>\n<p>For a list of mods used in the images, check out the <a href=\"https://www.nexusmods.com/baldursgate3/mods/4163\" target=\"_blank\" rel=\"noopener noreferrer\">page description of this mod on Nexus</a></p>",
+    "description": "<p style=\"text-align:center;\"><strong>Update 26.12.2026</strong></p>\n<p style=\"text-align:center;\">Added 1 new hair (Oliver), and 3 small variations of buzzcut (ie, scalp texture only).</p>\n<p style=\"text-align:center;\">Buzzcut styles will look a lot better with texture settings on high!</p>\n<p> </p>\n<hr>\n<p> </p>\n<p>Adds <del>29</del> a lot of various goblin and gith based mohawks and undercut hairs. They are autosnapping and will work on all races and body types.</p>\n<p> </p>\n<hr>\n<p> </p>\n<p>For a list of mods used in the images, check out the <a href=\"https://www.nexusmods.com/baldursgate3/mods/4163\" target=\"_blank\" rel=\"noopener noreferrer\">page description of this mod on Nexus</a></p>",
     "date_added": 1725518706,
-    "date_updated": 1790283060,
+    "date_updated": 1798295352,
     "date_live": 1725519474,
     "visible": 1,
     "status": 1,
@@ -12370,19 +12370,31 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/9d1a/32522086/crop_100x100/frog.png"
     },
     "modfile": {
-      "id": 8246854,
+      "id": 8671223,
       "mod_id": 4317381,
-      "version": "2.0.5.31",
-      "filename": "alt-hairs_0f86b73c-928c-033f-6-eht9.zip",
-      "changelog": "Added 4 new hairs: Murderelf, Cybershart, Fey Frisur, and Wet Cat.\nFixed broken physics on Gobbohawk hairs by removing them altogether.",
-      "date_added": 1790282589,
+      "version": "2.0.6.35",
+      "filename": "alt-hairs_0f86b73c-928c-033f-6-2p4t.zip",
+      "changelog": "added 3 variations of buzzcut and Oliver hair",
+      "date_added": 1798294645,
       "date_updated": 0,
-      "date_scanned": 1790282748,
-      "filesize": 84880987,
+      "date_scanned": 1798294826,
+      "filesize": 93800326,
       "platforms": [
         {
           "platform": "windows",
           "status": 1
+        },
+        {
+          "platform": "mac",
+          "status": 0
+        },
+        {
+          "platform": "xboxseriesx",
+          "status": 0
+        },
+        {
+          "platform": "ps5",
+          "status": 0
         }
       ]
     },
@@ -12490,7 +12502,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8246854
+        "modfile_live": 8671223
       }
     ]
   },
@@ -38154,7 +38166,7 @@
     "summary": "Unleash the power of your mind with the Mind Weaver class! This mod introduces a new playable class focused on psionic abilities, wielding psychic weapons, and manipulating the battlefield with their ****** prowess.",
     "description": "<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/mindweaversilverelegancebase2.png\" alt=\"\" width=\"800\" height=\"450\"></p>\n<p>This mod introduces the Mind Weaver, a homebrew class designed to fill the void of psychic-based and hybrid classes in Dungeons and Dragons. Mind Weavers are enigmatic masters of psionic energy, capable of manipulating thoughts, warping reality, and unleashing devastating psychic attacks. They are the architects of the battlefield, using their minds as weapons to control enemies, bolster allies, and bend the very fabric of reality to their will.</p>\n<p>For detailed description of all Subclasses and their full progression, spells, passives you can read through on Nexus <a title=\"Mind Weaver Class\" href=\"https://www.nexusmods.com/baldursgate3/mods/10431\" target=\"_blank\" rel=\"noopener noreferrer\">Mind Weaver Class</a>  as there is a ton of text which exceed the limit on mod.io and it is a homebrew class with 90% new spells and passives. All subclasses have had priority when designed to be balanced and in line with existing in game base classes. Individual progression for each subclass had details and link below </p>\n<p><span style=\"font-family:Euclid, Montserrat, 'Segoe UI', Roboto, Ubuntu, Helvetica, Arial, sans-serif;background-color:#0d0d10;\">Class is currently is setup to go to level 20 if you are using expansion or unlocked level curve and supports spell upcasts and feat gain.  Otherwise all spells and passives are unlocked by level 12.</span></p>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/mindweaver.2.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h2><strong>Mind Weaver</strong></h2>\n<p>Mind Weavers are masters of psychic and psionic energies, capable of bending the minds and wills of their foes to their advantage. Drawing from a deep well of mental prowess, they unleash powerful spells that devastate enemies and protect allies. Mind Weavers manipulate thoughts, project their consciousness, and harness the power of the astral plane to amplify their abilities. With a focus on intelligence and precision, they excel in controlling the battlefield and outsmarting their opponents through sheer mental force. Their connection to the astral plane allows them to draw upon cosmic energies, creating powerful psychic barriers and weaving intricate mental illusions. This makes them unparalleled strategists and formidable adversaries.</p>\n<h2><strong>Subclasses </strong></h2>\n<hr>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/shadowmind.2.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h2><strong>Shadowmind</strong></h2>\n<div>\n<div>Shadowminds represent the darker aspect of psionics, those who learned to weaponize fear, paranoia, and the toxic thoughts that lurk in every mind. They've discovered that shadows are not merely absence of light, but psychic imprints where consciousness fears to tread. By manifesting their own mental shadow, they can be in two places at once, attacking from unexpected angles while their enemies fight phantoms. The poison element represents corrupted thoughts and psychic toxins, not physical venom, but mental contamination that sickens the mind and body alike.</div>\n<br>\n<div> </div>\n<h3><strong><a title=\"Shadowmind Progression\" href=\"https://www.nexusmods.com/baldursgate3/articles/1621\" target=\"_blank\" rel=\"noopener noreferrer\">Shadowmind Progression</a></strong></h3>\n</div>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/mindblademagus.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h2><strong>Mindblade Magus</strong></h2>\n<div>\n<div>The Mindblade Magus embodies the perfect fusion of arcane and steel. With every swing, they infuse their weapon with elemental energy, turning a blade strike into a storm of thought and power. Lightning arcs along the edge, fire sears from the wound, frost clings to their movements, thunder resounds from their blows, and acid corrodes where the strike lands. Through Spellstrike, the Mindblade weaves spell and steel into one seamless assault delivering devastating power at the cost of precision, or measured strikes with uncanny control. To face a Mindblade Magus is to duel against mind and matter entwined, where each motion is guided by the will of thought itself.</div>\n<div> </div>\n<h3><a href=\"https://www.nexusmods.com/baldursgate3/articles/1543\" target=\"_blank\" rel=\"noopener noreferrer\">Mindblade Magus Progression</a></h3>\n</div>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/soulscion.1.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h2><strong>Soul Scion</strong></h2>\n<div>\n<div>Unlike their psionic brethren who manipulate the mind, Soul Scions are Mind Weavers who turned to Animacy, the study of the soul itself. Rejecting the traditional psychic arts of their kind, they sought a deeper understanding of existence. Striking down their foes, they their very Soul Essence, harvesting the remnants of shattered spirits to fuel devastating abilities. This stolen energy allows them to empower themselves, weaken their enemies, and dominate the battlefield with unnatural resilience and control. A Soul Scion does not simply fight; they twist the fabric of existence, siphoning power from adversaries to enhance their own might while crippling the will of those who stand against them.</div>\n<br>\n<div>Masters of buffing, debuffing, and soul domination, they use Soul Essence to turn combat in their favor, whether by bolstering their speed and strength, sapping the will of their enemies, or unleashing devastating spells fueled by the echoes of the fallen. A Soul Scion does not simply break their foes, they unravel them, reshaping their soul and spirit into weapons of war.</div>\n<div> </div>\n<h3><a title=\"Soul Scion Progression\" href=\"https://www.nexusmods.com/baldursgate3/articles/1340\" target=\"_blank\" rel=\"noopener noreferrer\">Soul Scion Progression</a></h3>\n<p> </p>\n</div>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/frostveilsage.1.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h2><strong>Frostveil Sage</strong></h2>\n<p>Frostveil Sages are a splintered order of Mind Weavers, once counted among the Astral Seers, who gazed deep into the astral plane but turned their focus outward, beyond its boundaries. Their relentless curiosity led them to the frozen, celestial realms, where the raw, unyielding power of the cosmos offered a strength unparalleled in the astral void. These Sages abandoned their ties to the Astral Seers, seeking a new form of mastery in the unrelenting frost of the celestial worlds. Wielding a staff infused with celestial frost, Frostveil Sages blend their background in astral manipulation with the chilling power of otherworldly ice magic. Each strike of their staff and every spell they cast channels the frigid energy of the stars, capable of freezing enemies solid or shattering them with bursts of glacial force. This mastery of celestial frost grants them devastating melee attacks, dynamic area control, and the ability to reshape the battlefield into a frozen wasteland.</p>\n<h3><a href=\"https://www.nexusmods.com/baldursgate3/articles/1234\">Frostveil Sage Progression</a></h3>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/psionicwarden.2.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h3><strong>Psionic Warden</strong></h3>\n<p>Psionic Wardens are a unique blend of mental fortitude and physical prowess, embodying the perfect balance between warrior and spellcaster. As a specialized subclass of the Mind Weaver, Psionic Wardens channel their psychic energies into their weapons, seamlessly fusing melee combat with psionic power. They excel in devastating their enemies with powerful strikes imbued with psychic energy. Their abilities include telekinetic manipulation, astral shielding, and psionic infusion, enhancing their combat effectiveness and versatility on the battlefield. Psionic Wardens dominate the heat of battle through their unique talents, maintaining control and overwhelming their foes. Their connection to the astral plane allows them to unleash devastating attacks and maneuver with unmatched agility, making them formidable adversaries.</p>\n<h3><a title=\"Psionic Warden progression\" href=\"https://www.nexusmods.com/baldursgate3/articles/1018\" target=\"_blank\" rel=\"noopener noreferrer\">Psionic Warden progression</a></h3>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/forceblade.2.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h3><strong>Forceblade</strong></h3>\n<p>Forceblades are formidable warriors who combine their exceptional melee combat skills with potent psionic energy. Clad in heavy armor, they wield large greatswords imbued with psychic power, expelling such immense force that the psychic damage fully manifests as force damage. This unique ability allows them to create devastating attacks and shockwaves, obliterating their enemies’ defenses with sheer kinetic power. Forceblades excel in close-quarters combat, using their psionic abilities to enhance their strength, speed, and agility. Their powerful strikes not only deal significant physical and force damage but also shatter their enemies’ bodies and armor, leaving them broken and vulnerable. With their unparalleled blend of martial prowess and psychic might, Forceblades dominate the battlefield with relentless and overwhelming force.</p>\n<h3><a title=\"Forceblade progression\" href=\"https://www.nexusmods.com/baldursgate3/articles/1019\" target=\"_blank\" rel=\"noopener noreferrer\">Forceblade progression</a></h3>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/astralseer.2.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h3><strong>Astral Seer</strong></h3>\n<p>Astral Seers are masterful spellcasters who draw upon the vast energies of the astral plane to bend reality to their will. With unparalleled control over psychic power, they can devastate enemies with powerful spells that warp and shatter the fabric of existence. Astral Seers excel in long-range combat, using their ****** acuity to manipulate the battlefield and overwhelm their foes with cosmic force. In addition to their destructive capabilities, they possess the unique ability to mend and buff their allies, enhancing their strength and resilience. However, their immense power comes with a cost, as their psychic enhancements can sometimes cause unforeseen side effects to those they seek to aid. Balancing their formidable offensive and supportive abilities, Astral Seers are both feared and revered on the battlefield, wielding the raw power of the astral plane.</p>\n<h3><a title=\"Astral Seer progression\" href=\"https://www.nexusmods.com/baldursgate3/articles/1020\" target=\"_blank\" rel=\"noopener noreferrer\">Astral Seer progression</a></h3>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/voidreaver.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h3><strong>Void reaver</strong>\n</he><p>th* Void Reaver is a master of dual-wielding and close-quarters spellcasting, harnessing both the ****** powers of the Mind Weavers and the mysterious energies of the void. With twin blades imbued with potent psionic energy, they seamlessly blend melee combat with spellcasting, gaining unique advantages in close combat. Their connection to the void allows them to momentarily slip between dimensions, existing partially within the void itself. This grants them unparalleled mobility, enabling them to evade attacks, reposition with precision, and unleash psionic fury with deadly accuracy. On the battlefield, the Void Reaver is a relentless force, merging intense aggression with the tactical edge of dimensional manipulation, making them a feared and unstoppable presence.</p>\n<h3><a title=\"Void Reaver progression\" href=\"https://www.nexusmods.com/baldursgate3/articles/1021\" target=\"_blank\" rel=\"noopener noreferrer\">Void Reaver progression</a></h3>\n<p> </p>\n<p><img src=\"https://image.modcdn.io/members/e51d/33530167/profile/strider.png\" alt=\"\" width=\"300\" height=\"300\"></p>\n<h3><strong>Aetheric Strider<br></strong></h3>\n<p>Aetheric Striders are elusive assassins, masters of both the ethereal and the physical realms. Drawing upon the boundless energy of the aether, they strike from the shadows, combining deadly precision with supernatural agility. Wielding a bow and sword in perfect harmony, they can shift effortlessly between long-range precision and devastating melee strikes. Each arrow loosed from their bow hums with psychic energy, while their sword cleaves with necrotic force, sapping the very life from their foes. Their signature ability allows them to teleport through the aether after every strike, closing the gap to deliver fatal blows or retreating into the shadows to line up their next shot. Aetheric Striders are feared assassins, bending time and space to hunt their quarry, leaving nothing but echoes of death in their wake.</p>\n<h3><a title=\"Aetheric Strider Progression\" href=\"https://www.nexusmods.com/baldursgate3/articles/1182\" target=\"_blank\" rel=\"noopener noreferrer\">Aetheric Strider Progression</a></h3>\n<div> </div>\n<div> </div>\n<div> </div>\n<p>Huge thanks and credit to <a href=\"https://mod.io/g/baldursgate3/u/edhelsereg\">edhelsereg</a> for creating the Mind Weaver icons so pelase check out his mods as he does some great work!</p>\n<div> </div>\n<div> </div>\n<h4><strong>Mind Weaver Addons</strong></h4>\n<ul>\n<li>Mind Weaver Custom Animations <a href=\"https://mod.io/g/baldursgate3/m/mindweaveranimations\">https://mod.io/g/baldursgate3/m/mindweaveranimations</a></li>\n<li>Feat every 1 Levels: <a href=\"https://mod.io/g/baldursgate3/m/mind-weaver-class-feat-every-1-levels\">https://mod.io/g/baldursgate3/m/mind-weaver-class-feat-every-1-levels</a></li>\n<li>Feat Every 2 Levels: <a href=\"https://mod.io/g/baldursgate3/m/mind-weaver-class-feat-every-2-levels\">https://mod.io/g/baldursgate3/m/mind-weaver-class-feat-every-2-levels</a></li>\n<li>Extra Feat at Level 2 <a href=\"https://mod.io/g/baldursgate3/m/mind-weaver-class-extra-feat-at-level-2\">https://mod.io/g/baldursgate3/m/mind-weaver-class-extra-feat-at-level-2</a></li>\n<li>French Translation: <a href=\"https://mod.io/g/baldursgate3/m/mindweaver-tradfr1\">https://mod.io/g/baldursgate3/m/mindweaver-tradfr1</a></li>\n<li>Russian Translation: <a href=\"https://mod.io/g/baldursgate3/m/ru-mindweaver\">https://mod.io/g/baldursgate3/m/ru-mindweaver</a></li>\n<li>Chinese Translation: <a href=\"https://mod.io/g/baldursgate3/m/mindweaver-chs\">https://mod.io/g/baldursgate3/m/mindweaver-chs</a></li>\n</ul>\n<p> </p>\n<p> </p>\n<p>Some good mods equipment that can synergize with Mind Weaver class is her** <a href=\"https://mod.io/g/baldursgate3/m/wands-and-weave-wizard-equipment\">https://mod.io/g/baldursgate3/m/wands-and-weave-wizard-equipment</a> made by GraphicFade, same person that made the current items inside Mind Weaver.</p>\n<p>All credit to GraphicFade for creating Mind Weaver specific items listed below:</p>\n<ul>\n<li>Bracers and Ring are sold by Talli in last light inn</li>\n<li>Boots are sold by Lann Tarv at moonrise tower</li>\n<li>Robe and Amulet are sold by the Hoarding Merregon in the Gauntlet of Shar</li>\n</ul>\n<p> </p>\n<hr>\n<p> </p>",
     "date_added": 1726827970,
-    "date_updated": 1797615231,
+    "date_updated": 1798287637,
     "date_live": 1726833531,
     "visible": 1,
     "status": 1,
@@ -38168,15 +38180,15 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/e51d/33530167/crop_100x100/id.png"
     },
     "modfile": {
-      "id": 8628978,
+      "id": 8670790,
       "mod_id": 4350636,
-      "version": "1.0.0.616",
-      "filename": "mindweaver_63d2a82d-84e1-05be-3iem.zip",
-      "changelog": "First off and before anything, huge thanks to edhelsereg for the mind weaver icons, he did an unreal job on them so please check out his mods https://mod.io/g/baldursgate3/u/edhelsereg as he does some amazing work!!!!!\n\nShadowmind\n - YOU MUST RESPEC to another class/subclass before applying this update if you are using Shadowmind\n - Shadowmind now has 2 alternate progressions that are chosen based on Shadow Path at Level 1\n - Path of Living Shadow is the current implementation summoning Living Shadow \n - Path of Inner Darkness gives Shadowmind abilities and spells that Living Shadow uses but they cost your own resources (Reaction + Bonus Action) and are reduced in power and duration\n - Path of Darkness abilities now have all custom animations for Living Shadow spells if using Custom Animations addon\n - Check main article on Nexus for progression for Path of Inner Darkness and any new abilities it gains like Shadow Magic, etc..\n - Psivenom Fang was chnaged to deal half Weapon poison damage + 1d4 psychic damage as character weapon damage due to the dual swing + 4 sources of damage were causing too many damage riders to apply and was too strong unintentionally\n - Shared Malice (Living Shadow path) and Malice (Inner Darkness path) were also changed do 17 attack roll and 7 saving throw natural rolls inmstead of 16 and 6 so malice in general triggers slightly less\n\nSoul Scion\n - Added Spirit Rend cantrip whhich deals small amount of damage but generates soul essence. It's intended for the strength based Scion to have a ranged option as dexterity with Ranged Soul Lash will still do more damage. Even though it will animate firing 2 rays this cantrip still ends up being a D8 cantrip, slightly weaker and the entire intent is for strength based Scion to generate Soul Essence and not damage\n - Spirit Rend: Tear essence from a creature's soul, dealing Necrotic damage and gaining Soul Essence. At Level 4 you unleash a second soul rending ray dealing Necrotic damage and restoring additional Essence.\n - Anima Shield is now removed when combat ends\n - Soul Ignition changed from Charisma to Intelligence saving throw\n\nFrostveil Sage\n - Adjusted Rimeclaw scaling by level (buffed due to no longer being permanent)\n - Rimeclaw is no longer permanent, can be summoned 2 times per rest, lasts for 10 turns and costs a bonus action + custom resource\n - All Rimeclaw spells and attacks have been slightly buffed to compensate it no longer being a permanent summon\n - Glacial Arc has been changed to melee weapon attack dealing half weapon damage, once per short rest and inflicts 4 stacks of Frostbite (now benefits from any damage riders)\n - Chillbound Strike (Cold) VFX have been updated to reflect actually being Cold damage\n - Cryostar Decent has been changed to a vertical projectile flying from above and on impact will now freeze any target for 1 turn in a 2m radius",
-      "date_added": 1797614781,
+      "version": "1.0.0.619",
+      "filename": "mindweaver_63d2a82d-84e1-05be-jppv.zip",
+      "changelog": "Frostveil Sage\n - Fixed Hypothermic Collapse area of effect being 4m at every spell level and additional range being granted with Cryomancer Reach",
+      "date_added": 1798287457,
       "date_updated": 0,
-      "date_scanned": 1797615033,
-      "filesize": 136248646,
+      "date_scanned": 1798287701,
+      "filesize": 136248659,
       "platforms": [
         {
           "platform": "windows",
@@ -38184,15 +38196,15 @@
         },
         {
           "platform": "mac",
-          "status": 3
+          "status": 0
         },
         {
           "platform": "xboxseriesx",
-          "status": 3
+          "status": 0
         },
         {
           "platform": "ps5",
-          "status": 3
+          "status": 0
         }
       ]
     },
@@ -38265,7 +38277,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8628978
+        "modfile_live": 8670790
       }
     ]
   },
@@ -112816,7 +112828,7 @@
     "summary": "This addon for Mind Weaver Class takes advantage of the custom animations for spells from subclasses like Arcane Archer, 4 Elements Monk, Levitation, etc... and adds them to specific Mind Weaver subclasses.",
     "description": "<p>Currently Aetheric Strider bow spell animations are available and will use a custom VFX version and animations from Arcane Archer, Shadowmind has Shadow Monk animations and Frostveil Sage has 4 Elements Monk body animations for spells with its own specific Frost VFX.</p>\n<p> </p>\n<p><strong>Note: </strong>Due to Gnome race having some strange asset loading the ANimations within this mod will not work for the Gnome race with the listed subclasses but work with every other race.</p>\n<p> </p>\n<h2>WARNING!!!! Changing animations like this will not be compatible with any other mods that edit animations tied to classes or races so use only one!!!</h2>",
     "date_added": 1744985306,
-    "date_updated": 1797615081,
+    "date_updated": 1798287626,
     "date_live": 1745003209,
     "visible": 1,
     "status": 1,
@@ -112830,14 +112842,14 @@
       "profile_img_100x100_url": "https://thumb.modcdn.io/members/e51d/33530167/crop_100x100/id.png"
     },
     "modfile": {
-      "id": 8628985,
+      "id": 8670795,
       "mod_id": 4879175,
-      "version": "1.0.0.110",
-      "filename": "mindweaveranimations_08344bbe-htxv.zip",
+      "version": "1.0.0.111",
+      "filename": "mindweaveranimations_08344bbe-actk.zip",
       "changelog": null,
-      "date_added": 1797614834,
+      "date_added": 1798287509,
       "date_updated": 0,
-      "date_scanned": 1797614853,
+      "date_scanned": 1798287526,
       "filesize": 7776528,
       "platforms": [
         {
@@ -112972,7 +112984,7 @@
       },
       {
         "platform": "windows",
-        "modfile_live": 8628985
+        "modfile_live": 8670795
       }
     ]
   },
